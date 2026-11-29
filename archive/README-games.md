@@ -1246,3 +1246,13 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![조개빛 수조에서 주황 산호와 청록 해초 타일로 해안을 연결하는 육각 헥스 게임판](../daily/2026-11-15-hex-coral-walk/screenshot.png)
 
 [게임 파일](../daily/2026-11-15-hex-coral-walk/index.html) · [모바일 화면](../daily/2026-11-15-hex-coral-walk/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-15-hex-coral-walk/DESIGN.md)
+
+### 천점 주사위 · 세탁표 교환소
+
+![회백색 세탁 전표 위에서 파란 눈 주사위를 골라 주홍 교환권 점수를 보관하는 천점 주사위 게임판](../daily/2026-11-18-farkle-laundry-token/screenshot.png)
+
+[게임 파일](../daily/2026-11-18-farkle-laundry-token/index.html) · [모바일 화면](../daily/2026-11-18-farkle-laundry-token/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-18-farkle-laundry-token/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-18 | 천점 주사위 · 세탁표 교환소 | 회백색 세탁 전표 위에서 점수 눈을 골라 보관하며 1000점을 먼저 채우는 고전 천점 주사위입니다. |
