@@ -22,5 +22,11 @@ game.board[0][1] = 'king';
 game = applyMove(game, 0, 1, 0, 0);
 assert.equal(winner(game), 'defend', '왕이 모서리로 탈출하면 수비 승리');
 
+game = createGame({ turn: 'attack', board: Array.from({ length: 9 }, () => Array(9).fill(null)) });
+game.board[2][2] = 'king';
+[[1,2],[3,2],[2,1],[2,3],[0,0]].forEach(([r,c]) => game.board[r][c] = 'attack');
+game = applyMove(game, 0, 0, 0, 1);
+assert.equal(winner(game), 'attack', '왕이 왕좌를 떠난 뒤에도 네 방향으로 포위되면 공격 승리');
+
 assert.throws(() => applyMove(createGame(), 0, 3, 1, 4), /둘 수 없는 이동/);
 console.log('타블루트 로직 테스트 통과');

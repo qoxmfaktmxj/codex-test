@@ -50,8 +50,9 @@
         board[r][c] = null; captured.push(target);
       }
     });
-    const king = board[4]?.[4] === 'king' ? [4,4] : null;
-    if (king && [[1,0],[-1,0],[0,1],[0,-1]].every(([dr,dc]) => board[king[0]+dr]?.[king[1]+dc] === 'attack')) { board[4][4] = null; captured.push('king'); }
+    let king = null;
+    board.forEach((row, r) => row.forEach((token, c) => { if (token === 'king') king = [r, c]; }));
+    if (king && [[1,0],[-1,0],[0,1],[0,-1]].every(([dr,dc]) => board[king[0]+dr]?.[king[1]+dc] === 'attack')) { board[king[0]][king[1]] = null; captured.push('king'); }
     return { board, turn: game.turn === 'attack' ? 'defend' : 'attack', captured };
   }
 
