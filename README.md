@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-03 | [타블루트 · 빙하 협만](daily/2026-12-03-tablut-ice-fjord/index.html) | 서리 낀 협만의 다이아몬드 항로에서 왕을 얼음 항구까지 탈출시키거나 포위하는 바이킹 고전 타블루트입니다. |
 | 2026-11-29 | [수라카르타 · 환승 노선도](daily/2026-11-29-surakarta-metro-map/index.html) | 형광 지하철 노선도에서 환승 고리를 지나 상대 말을 잡는 인도네시아 고전 수라카르타입니다. |
 | 2026-11-28 | [거위 게임 · 강물 인쇄소](daily/2026-11-28-goose-river-print/index.html) | 하늘빛 실크스크린 강 지도에서 주사위를 굴려 24번 강 어귀에 먼저 닿는 유럽 고전 거위 게임입니다. |
 | 2026-11-27 | [아치 · 도자기 창](daily/2026-11-27-achi-ceramic-window/index.html) | 석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 이웃 칸으로 옮겨 세 장을 먼저 잇는 가나 고전 아치입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-22 | [로타 · 역 시계](daily/2026-11-22-rota-station-clock/index.html) | 밝은 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 이웃 칸으로 옮겨 한 줄을 먼저 만드는 고대 로타입니다. |
 | 2026-11-21 | [세네트 · 종이 극장](daily/2026-11-21-senet-paper-theater/index.html) | 크림 인쇄지 극장의 긴 30칸 무대에서 푸른 배우와 붉은 배우를 교환하며 정확히 퇴장시키는 고전 세네트입니다. |
 | 2026-11-20 | [오와레 · 베틀 작업장](daily/2026-11-20-oware-weavers-loom/index.html) | 청남색 베틀 위 씨앗 상자에서 씨앗을 뿌리고 둘·셋 알이 된 상대 칸을 거두는 서아프리카 고전 오와레입니다. |
-| 2026-11-19 | [우르 왕실 경기 · 점토 경주](daily/2026-11-19-ur-clay-race/index.html) | 테라코타 점토 경주길에서 남빛과 토빛 말을 로제트 칸으로 이끌어 일곱 말을 먼저 도착시키는 고전 우르 왕실 경기입니다. |
 
 ## 최근 게임 화면
+
+### 타블루트 · 빙하 협만
+
+![서리 낀 협만 지도 위 45도 다이아몬드 9×9 항로에서 검푸른 공격대와 황토 수비대를 움직이는 타블루트 게임판](daily/2026-12-03-tablut-ice-fjord/screenshot.png)
+
+[게임 파일](daily/2026-12-03-tablut-ice-fjord/index.html) · [모바일 화면](daily/2026-12-03-tablut-ice-fjord/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-03-tablut-ice-fjord/DESIGN.md)
 
 ### 수라카르타 · 환승 노선도
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-20-oware-weavers-loom/index.html) · [모바일 화면](daily/2026-11-20-oware-weavers-loom/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-20-oware-weavers-loom/DESIGN.md)
 
-### 우르 왕실 경기 · 점토 경주
-
-![테라코타 점토판의 비대칭 S자 경주길에서 남빛과 토빛 말을 로제트 칸으로 옮기는 우르 왕실 경기 게임판](daily/2026-11-19-ur-clay-race/screenshot.png)
-
-[게임 파일](daily/2026-11-19-ur-clay-race/index.html) · [모바일 화면](daily/2026-11-19-ur-clay-race/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-19-ur-clay-race/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-03-tablut-ice-fjord/game-logic.test.js
 node daily/2026-11-29-surakarta-metro-map/game-logic.test.js
 node daily/2026-11-28-goose-river-print/game-logic.test.js
 node daily/2026-11-27-achi-ceramic-window/game-logic.test.js
