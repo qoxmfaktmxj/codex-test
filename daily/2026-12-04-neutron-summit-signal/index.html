@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>뉴트론 · 정상 신호</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <main class="station">
+    <header><p class="eyebrow">1968 · 밀어내기 전략</p><h1>뉴트론 <span>정상 신호</span></h1><p class="lede">중성자를 먼저 내 관측선으로 미끄러뜨리세요. 중성자 다음에는 반드시 내 말을 한 번 움직입니다.</p></header>
+    <section class="playfield" aria-label="뉴트론 게임">
+      <aside class="side south"><b>남쪽 관측대</b><span id="south-count">5개 신호말</span></aside>
+      <div class="board-wrap"><div id="board" class="board" role="grid" aria-label="5 곱하기 5 뉴트론 판"></div><p id="status" class="status" aria-live="polite"></p></div>
+      <aside class="side north"><b>북쪽 관측대</b><span id="north-count">5개 신호말</span></aside>
+    </section>
+    <section class="instructions"><p><strong>조작</strong> 움직일 말과 도착 칸을 차례로 누르세요. 키보드는 Tab과 Enter를 사용할 수 있습니다.</p><button id="reset" type="button">새 관측 시작</button></section>
+  </main>
+  <script src="game-logic.js"></script><script src="app.js"></script>
+</body>
+</html>

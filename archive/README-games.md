@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 오와레 · 베틀 작업장
+
+![청남색 직물 베틀의 2×6 타원 씨앗 상자에서 남색과 주홍 씨앗을 뿌리는 오와레 게임판](../daily/2026-11-20-oware-weavers-loom/screenshot.png)
+
+[게임 파일](../daily/2026-11-20-oware-weavers-loom/index.html) · [모바일 화면](../daily/2026-11-20-oware-weavers-loom/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-20-oware-weavers-loom/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-20 | 오와레 · 베틀 작업장 | 청남색 베틀 위 씨앗 상자에서 씨앗을 뿌리고 둘·셋 알이 된 상대 칸을 거두는 서아프리카 고전 오와레입니다. |
+
 ### 오목 · 먹빛 정원
 
 ![종이 섬유가 비치는 한지 위 먹빛과 백색 돌을 놓아 다섯 알을 잇는 9×9 오목 게임판](../daily/2026-11-17-gomoku-ink-garden/screenshot.png)
