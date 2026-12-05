@@ -1,0 +1,20 @@
+const assert = require('node:assert/strict');
+const { createGame, legalMoves, applyMove, winner } = require('./game-logic.js');
+
+let game = createGame();
+assert.equal(game.board.length, 6);
+assert.equal(game.turn, 'coral');
+assert.ok(legalMoves(game, 5, 0).some(([r, c]) => r === 2 && c === 0), '아마존은 빈 길을 직선으로 이동한다');
+assert.ok(!legalMoves(game, 5, 0).some(([r, c]) => r === 5 && c === 5), '자기 말 위에는 둘 수 없다');
+game = applyMove(game, 5, 0, 2, 0);
+assert.equal(game.phase, 'arrow');
+assert.equal(game.board[2][0], 'coral');
+game = applyMove(game, 2, 0, 3, 0);
+assert.equal(game.board[3][0], 'arrow');
+assert.equal(game.turn, 'ink');
+assert.equal(game.phase, 'queen');
+const trapped = createGame({ board: Array.from({ length: 6 }, () => Array(6).fill('arrow')), turn: 'coral' });
+trapped.board[2][2] = 'coral';
+assert.equal(winner(trapped), 'ink', '움직일 수 없으면 상대가 이긴다');
+assert.throws(() => applyMove(createGame(), 5, 0, 4, 3), /둘 수 없는 이동/);
+console.log('아마존 로직 테스트 통과');

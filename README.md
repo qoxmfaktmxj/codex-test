@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-05 | [아마존 · 리소 정원](daily/2026-12-05-amazons-riso-garden/index.html) | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
 | 2026-12-04 | [뉴트론 · 정상 신호](daily/2026-12-04-neutron-summit-signal/index.html) | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
 | 2026-12-03 | [타블루트 · 빙하 협만](daily/2026-12-03-tablut-ice-fjord/index.html) | 서리 낀 협만의 다이아몬드 항로에서 왕을 얼음 항구까지 탈출시키거나 포위하는 바이킹 고전 타블루트입니다. |
 | 2026-11-29 | [수라카르타 · 환승 노선도](daily/2026-11-29-surakarta-metro-map/index.html) | 형광 지하철 노선도에서 환승 고리를 지나 상대 말을 잡는 인도네시아 고전 수라카르타입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-24 | [키르캇 · 모래 탁자](daily/2026-11-24-qirkat-sand-table/index.html) | 햇빛 어린 모래 발굴판에서 청록과 적토 안료 조각으로 상대를 뛰어넘어 걷는 고대 키르캇입니다. |
 | 2026-11-23 | [나인 맨즈 모리스 · 유리 회랑](daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) | 성당의 청록·산호 색유리 회랑에서 아홉 말을 한 줄로 세워 상대 말을 걷는 고전 나인 맨즈 모리스입니다. |
 | 2026-11-22 | [로타 · 역 시계](daily/2026-11-22-rota-station-clock/index.html) | 밝은 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 이웃 칸으로 옮겨 한 줄을 먼저 만드는 고대 로타입니다. |
-| 2026-11-21 | [세네트 · 종이 극장](daily/2026-11-21-senet-paper-theater/index.html) | 크림 인쇄지 극장의 긴 30칸 무대에서 푸른 배우와 붉은 배우를 교환하며 정확히 퇴장시키는 고전 세네트입니다. |
 
 ## 최근 게임 화면
+
+### 아마존 · 리소 정원
+
+![크림 인쇄지 위 초록 격자 정원에서 산호와 먹빛 정원사가 길을 막는 6×6 아마존 게임판](daily/2026-12-05-amazons-riso-garden/screenshot.png)
+
+[게임 파일](daily/2026-12-05-amazons-riso-garden/index.html) · [모바일 화면](daily/2026-12-05-amazons-riso-garden/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-05-amazons-riso-garden/DESIGN.md)
 
 ### 뉴트론 · 정상 신호
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-22-rota-station-clock/index.html) · [모바일 화면](daily/2026-11-22-rota-station-clock/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-22-rota-station-clock/DESIGN.md)
 
-### 세네트 · 종이 극장
-
-![크림 인쇄지 무대와 주홍 커튼 사이의 3×10 세네트 보드에서 푸른 배우와 붉은 배우를 움직이는 게임판](daily/2026-11-21-senet-paper-theater/screenshot.png)
-
-[게임 파일](daily/2026-11-21-senet-paper-theater/index.html) · [모바일 화면](daily/2026-11-21-senet-paper-theater/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-21-senet-paper-theater/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-05-amazons-riso-garden/game-logic.test.js
 node daily/2026-12-04-neutron-summit-signal/game-logic.test.js
 node daily/2026-12-03-tablut-ice-fjord/game-logic.test.js
 node daily/2026-11-29-surakarta-metro-map/game-logic.test.js

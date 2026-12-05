@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 세네트 · 종이 극장
+
+![크림 인쇄지 무대와 주홍 커튼 사이의 3×10 세네트 보드에서 푸른 배우와 붉은 배우를 움직이는 게임판](../daily/2026-11-21-senet-paper-theater/screenshot.png)
+
+[게임 파일](../daily/2026-11-21-senet-paper-theater/index.html) · [모바일 화면](../daily/2026-11-21-senet-paper-theater/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-21-senet-paper-theater/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-21 | 세네트 · 종이 극장 | 크림 인쇄지 극장의 긴 30칸 무대에서 푸른 배우와 붉은 배우를 교환하며 정확히 퇴장시키는 고전 세네트입니다. |
+
 ### 오와레 · 베틀 작업장
 
 ![청남색 직물 베틀의 2×6 타원 씨앗 상자에서 남색과 주홍 씨앗을 뿌리는 오와레 게임판](../daily/2026-11-20-oware-weavers-loom/screenshot.png)
