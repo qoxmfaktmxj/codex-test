@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
 | 2026-12-05 | [아마존 · 리소 정원](daily/2026-12-05-amazons-riso-garden/index.html) | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
 | 2026-12-04 | [뉴트론 · 정상 신호](daily/2026-12-04-neutron-summit-signal/index.html) | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
 | 2026-12-03 | [타블루트 · 빙하 협만](daily/2026-12-03-tablut-ice-fjord/index.html) | 서리 낀 협만의 다이아몬드 항로에서 왕을 얼음 항구까지 탈출시키거나 포위하는 바이킹 고전 타블루트입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-26 | [바그 찰 · 조류 해도](daily/2026-11-26-konane-tide-chart/index.html) | 청록 해도 위에서 염소 스무 마리와 호랑이 네 마리가 서로 길을 막고 뛰어넘는 네팔 고전 바그 찰입니다. |
 | 2026-11-24 | [키르캇 · 모래 탁자](daily/2026-11-24-qirkat-sand-table/index.html) | 햇빛 어린 모래 발굴판에서 청록과 적토 안료 조각으로 상대를 뛰어넘어 걷는 고대 키르캇입니다. |
 | 2026-11-23 | [나인 맨즈 모리스 · 유리 회랑](daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) | 성당의 청록·산호 색유리 회랑에서 아홉 말을 한 줄로 세워 상대 말을 걷는 고전 나인 맨즈 모리스입니다. |
-| 2026-11-22 | [로타 · 역 시계](daily/2026-11-22-rota-station-clock/index.html) | 밝은 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 이웃 칸으로 옮겨 한 줄을 먼저 만드는 고대 로타입니다. |
 
 ## 최근 게임 화면
+
+### 세 남자 모리스 · 활자 경기면
+
+![크림 뉴스프린트의 큼직한 3×3 활자 격자에서 먹빛과 주홍 활자를 옮기는 세 남자 모리스 게임판](daily/2026-12-06-three-mens-morris-newsprint/screenshot.png)
+
+[게임 파일](daily/2026-12-06-three-mens-morris-newsprint/index.html) · [모바일 화면](daily/2026-12-06-three-mens-morris-newsprint/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-06-three-mens-morris-newsprint/DESIGN.md)
 
 ### 아마존 · 리소 정원
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) · [모바일 화면](daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-23-nine-mens-morris-glass-cloister/DESIGN.md)
 
-### 로타 · 역 시계
-
-![밝은 석회 벽 위 코발트 법랑 원형 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 정렬하는 로타 게임판](daily/2026-11-22-rota-station-clock/screenshot.png)
-
-[게임 파일](daily/2026-11-22-rota-station-clock/index.html) · [모바일 화면](daily/2026-11-22-rota-station-clock/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-22-rota-station-clock/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-06-three-mens-morris-newsprint/game-logic.test.js
 node daily/2026-12-05-amazons-riso-garden/game-logic.test.js
 node daily/2026-12-04-neutron-summit-signal/game-logic.test.js
 node daily/2026-12-03-tablut-ice-fjord/game-logic.test.js

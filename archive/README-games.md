@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 로타 · 역 시계
+
+![밝은 석회 벽 위 코발트 법랑 원형 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 정렬하는 로타 게임판](../daily/2026-11-22-rota-station-clock/screenshot.png)
+
+[게임 파일](../daily/2026-11-22-rota-station-clock/index.html) · [모바일 화면](../daily/2026-11-22-rota-station-clock/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-22-rota-station-clock/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-22 | 로타 · 역 시계 | 밝은 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 이웃 칸으로 옮겨 한 줄을 먼저 만드는 고대 로타입니다. |
+
 ### 세네트 · 종이 극장
 
 ![크림 인쇄지 무대와 주홍 커튼 사이의 3×10 세네트 보드에서 푸른 배우와 붉은 배우를 움직이는 게임판](../daily/2026-11-21-senet-paper-theater/screenshot.png)
