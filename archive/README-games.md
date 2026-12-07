@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 나인 맨즈 모리스 · 유리 회랑
+
+![흰 석회 벽 위 청록과 산호 색유리의 세 겹 정사각 회랑에서 유리말을 정렬하는 나인 맨즈 모리스 게임판](../daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot.png)
+
+[게임 파일](../daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) · [모바일 화면](../daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-23-nine-mens-morris-glass-cloister/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-23 | 나인 맨즈 모리스 · 유리 회랑 | 성당의 청록·산호 색유리 회랑에서 아홉 말을 한 줄로 세워 상대 말을 걷는 고전 나인 맨즈 모리스입니다. |
+
 ### 로타 · 역 시계
 
 ![밝은 석회 벽 위 코발트 법랑 원형 역 시계의 아홉 눈금에서 붉은 말과 푸른 말을 정렬하는 로타 게임판](../daily/2026-11-22-rota-station-clock/screenshot.png)

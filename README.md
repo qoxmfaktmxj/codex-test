@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-07 | [렌 초아 · 햇살 안뜰](daily/2026-12-07-len-choa-courtyard/index.html) | 햇빛 내리쬐는 석회 안뜰의 5×5 돌판에서 사자 둘이 사냥꾼을 뛰어넘어 포획하고, 사냥꾼은 사자를 봉쇄하는 캄보디아 고전 렌 초아입니다. |
 | 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
 | 2026-12-05 | [아마존 · 리소 정원](daily/2026-12-05-amazons-riso-garden/index.html) | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
 | 2026-12-04 | [뉴트론 · 정상 신호](daily/2026-12-04-neutron-summit-signal/index.html) | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-27 | [아치 · 도자기 창](daily/2026-11-27-achi-ceramic-window/index.html) | 석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 이웃 칸으로 옮겨 세 장을 먼저 잇는 가나 고전 아치입니다. |
 | 2026-11-26 | [바그 찰 · 조류 해도](daily/2026-11-26-konane-tide-chart/index.html) | 청록 해도 위에서 염소 스무 마리와 호랑이 네 마리가 서로 길을 막고 뛰어넘는 네팔 고전 바그 찰입니다. |
 | 2026-11-24 | [키르캇 · 모래 탁자](daily/2026-11-24-qirkat-sand-table/index.html) | 햇빛 어린 모래 발굴판에서 청록과 적토 안료 조각으로 상대를 뛰어넘어 걷는 고대 키르캇입니다. |
-| 2026-11-23 | [나인 맨즈 모리스 · 유리 회랑](daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) | 성당의 청록·산호 색유리 회랑에서 아홉 말을 한 줄로 세워 상대 말을 걷는 고전 나인 맨즈 모리스입니다. |
 
 ## 최근 게임 화면
+
+### 렌 초아 · 햇살 안뜰
+
+![테라코타 줄눈의 밝은 석회 안뜰에서 주홍 사자와 청록 사냥꾼이 맞서는 5×5 렌 초아 돌판](daily/2026-12-07-len-choa-courtyard/screenshot.png)
+
+[게임 파일](daily/2026-12-07-len-choa-courtyard/index.html) · [모바일 화면](daily/2026-12-07-len-choa-courtyard/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-07-len-choa-courtyard/DESIGN.md)
 
 ### 세 남자 모리스 · 활자 경기면
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-24-qirkat-sand-table/index.html) · [모바일 화면](daily/2026-11-24-qirkat-sand-table/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-24-qirkat-sand-table/DESIGN.md)
 
-### 나인 맨즈 모리스 · 유리 회랑
-
-![흰 석회 벽 위 청록과 산호 색유리의 세 겹 정사각 회랑에서 유리말을 정렬하는 나인 맨즈 모리스 게임판](daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot.png)
-
-[게임 파일](daily/2026-11-23-nine-mens-morris-glass-cloister/index.html) · [모바일 화면](daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-23-nine-mens-morris-glass-cloister/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-07-len-choa-courtyard/game-logic.test.js
 node daily/2026-12-06-three-mens-morris-newsprint/game-logic.test.js
 node daily/2026-12-05-amazons-riso-garden/game-logic.test.js
 node daily/2026-12-04-neutron-summit-signal/game-logic.test.js
