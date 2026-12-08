@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-08 | [무 토레레 · 항구 신호륜](daily/2026-12-08-mu-torere-harbor-signal/index.html) | 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
 | 2026-12-07 | [렌 초아 · 햇살 안뜰](daily/2026-12-07-len-choa-courtyard/index.html) | 햇빛 내리쬐는 석회 안뜰의 5×5 돌판에서 사자 둘이 사냥꾼을 뛰어넘어 포획하고, 사냥꾼은 사자를 봉쇄하는 캄보디아 고전 렌 초아입니다. |
 | 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
 | 2026-12-05 | [아마존 · 리소 정원](daily/2026-12-05-amazons-riso-garden/index.html) | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-28 | [거위 게임 · 강물 인쇄소](daily/2026-11-28-goose-river-print/index.html) | 하늘빛 실크스크린 강 지도에서 주사위를 굴려 24번 강 어귀에 먼저 닿는 유럽 고전 거위 게임입니다. |
 | 2026-11-27 | [아치 · 도자기 창](daily/2026-11-27-achi-ceramic-window/index.html) | 석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 이웃 칸으로 옮겨 세 장을 먼저 잇는 가나 고전 아치입니다. |
 | 2026-11-26 | [바그 찰 · 조류 해도](daily/2026-11-26-konane-tide-chart/index.html) | 청록 해도 위에서 염소 스무 마리와 호랑이 네 마리가 서로 길을 막고 뛰어넘는 네팔 고전 바그 찰입니다. |
-| 2026-11-24 | [키르캇 · 모래 탁자](daily/2026-11-24-qirkat-sand-table/index.html) | 햇빛 어린 모래 발굴판에서 청록과 적토 안료 조각으로 상대를 뛰어넘어 걷는 고대 키르캇입니다. |
 
 ## 최근 게임 화면
+
+### 무 토레레 · 항구 신호륜
+
+![청록 밤바다의 방사형 신호륜에서 붉은 부표와 푸른 부표가 중앙 등대 주변 항로를 봉쇄하는 무 토레레 게임판](daily/2026-12-08-mu-torere-harbor-signal/screenshot.png)
+
+[게임 파일](daily/2026-12-08-mu-torere-harbor-signal/index.html) · [모바일 화면](daily/2026-12-08-mu-torere-harbor-signal/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-08-mu-torere-harbor-signal/DESIGN.md)
 
 ### 렌 초아 · 햇살 안뜰
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-26-konane-tide-chart/index.html) · [모바일 화면](daily/2026-11-26-konane-tide-chart/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-26-konane-tide-chart/DESIGN.md)
 
-### 키르캇 · 모래 탁자
-
-![햇빛 어린 모래 발굴 탁자의 5×5 음각선에서 청록과 적토 안료 조각을 뛰어넘는 키르캇 게임판](daily/2026-11-24-qirkat-sand-table/screenshot.png)
-
-[게임 파일](daily/2026-11-24-qirkat-sand-table/index.html) · [모바일 화면](daily/2026-11-24-qirkat-sand-table/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-24-qirkat-sand-table/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-08-mu-torere-harbor-signal/game-logic.test.js
 node daily/2026-12-07-len-choa-courtyard/game-logic.test.js
 node daily/2026-12-06-three-mens-morris-newsprint/game-logic.test.js
 node daily/2026-12-05-amazons-riso-garden/game-logic.test.js

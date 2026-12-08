@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 키르캇 · 모래 탁자
+
+![햇빛 어린 모래 발굴 탁자의 5×5 음각선에서 청록과 적토 안료 조각을 뛰어넘는 키르캇 게임판](../daily/2026-11-24-qirkat-sand-table/screenshot.png)
+
+[게임 파일](../daily/2026-11-24-qirkat-sand-table/index.html) · [모바일 화면](../daily/2026-11-24-qirkat-sand-table/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-24-qirkat-sand-table/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-24 | 키르캇 · 모래 탁자 | 햇빛 어린 모래 발굴판에서 청록과 적토 안료 조각으로 상대를 뛰어넘어 걷는 고대 키르캇입니다. |
+
 ### 나인 맨즈 모리스 · 유리 회랑
 
 ![흰 석회 벽 위 청록과 산호 색유리의 세 겹 정사각 회랑에서 유리말을 정렬하는 나인 맨즈 모리스 게임판](../daily/2026-11-23-nine-mens-morris-glass-cloister/screenshot.png)
