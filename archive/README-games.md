@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 바그 찰 · 조류 해도
+
+![청록 인쇄 해도 위 5×5 격자에서 산호색 호랑이와 흰 염소 말을 움직이는 바그 찰 게임판](../daily/2026-11-26-konane-tide-chart/screenshot.png)
+
+[게임 파일](../daily/2026-11-26-konane-tide-chart/index.html) · [모바일 화면](../daily/2026-11-26-konane-tide-chart/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-26-konane-tide-chart/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-26 | 바그 찰 · 조류 해도 | 청록 해도 위에서 염소 스무 마리와 호랑이 네 마리가 서로 길을 막고 뛰어넘는 네팔 고전 바그 찰입니다. |
+
 ### 키르캇 · 모래 탁자
 
 ![햇빛 어린 모래 발굴 탁자의 5×5 음각선에서 청록과 적토 안료 조각을 뛰어넘는 키르캇 게임판](../daily/2026-11-24-qirkat-sand-table/screenshot.png)

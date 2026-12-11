@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-11 | [브리지트 · 햇살 직조판](daily/2026-12-11-bridg-it-sunroom-weave/index.html) | 유백색 창가의 5×5 직조점에 산호·코발트 실을 놓아 서로 마주 보는 가장자리를 먼저 잇는 고전 브리지트입니다. |
 | 2026-12-08 | [무 토레레 · 항구 신호륜](daily/2026-12-08-mu-torere-harbor-signal/index.html) | 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
 | 2026-12-07 | [렌 초아 · 햇살 안뜰](daily/2026-12-07-len-choa-courtyard/index.html) | 햇빛 내리쬐는 석회 안뜰의 5×5 돌판에서 사자 둘이 사냥꾼을 뛰어넘어 포획하고, 사냥꾼은 사자를 봉쇄하는 캄보디아 고전 렌 초아입니다. |
 | 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
@@ -17,9 +18,14 @@
 | 2026-11-29 | [수라카르타 · 환승 노선도](daily/2026-11-29-surakarta-metro-map/index.html) | 형광 지하철 노선도에서 환승 고리를 지나 상대 말을 잡는 인도네시아 고전 수라카르타입니다. |
 | 2026-11-28 | [거위 게임 · 강물 인쇄소](daily/2026-11-28-goose-river-print/index.html) | 하늘빛 실크스크린 강 지도에서 주사위를 굴려 24번 강 어귀에 먼저 닿는 유럽 고전 거위 게임입니다. |
 | 2026-11-27 | [아치 · 도자기 창](daily/2026-11-27-achi-ceramic-window/index.html) | 석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 이웃 칸으로 옮겨 세 장을 먼저 잇는 가나 고전 아치입니다. |
-| 2026-11-26 | [바그 찰 · 조류 해도](daily/2026-11-26-konane-tide-chart/index.html) | 청록 해도 위에서 염소 스무 마리와 호랑이 네 마리가 서로 길을 막고 뛰어넘는 네팔 고전 바그 찰입니다. |
 
 ## 최근 게임 화면
+
+### 브리지트 · 햇살 직조판
+
+![유백색 창가의 커다란 5×5 직조점에 산호와 코발트 실을 놓아 길을 잇는 브리지트 게임판](daily/2026-12-11-bridg-it-sunroom-weave/screenshot.png)
+
+[게임 파일](daily/2026-12-11-bridg-it-sunroom-weave/index.html) · [모바일 화면](daily/2026-12-11-bridg-it-sunroom-weave/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-11-bridg-it-sunroom-weave/DESIGN.md)
 
 ### 무 토레레 · 항구 신호륜
 
@@ -76,17 +82,12 @@
 
 [게임 파일](daily/2026-11-27-achi-ceramic-window/index.html) · [모바일 화면](daily/2026-11-27-achi-ceramic-window/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-27-achi-ceramic-window/DESIGN.md)
 
-### 바그 찰 · 조류 해도
-
-![청록 인쇄 해도 위 5×5 격자에서 산호색 호랑이와 흰 염소 말을 움직이는 바그 찰 게임판](daily/2026-11-26-konane-tide-chart/screenshot.png)
-
-[게임 파일](daily/2026-11-26-konane-tide-chart/index.html) · [모바일 화면](daily/2026-11-26-konane-tide-chart/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-26-konane-tide-chart/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-11-bridg-it-sunroom-weave/game-logic.test.js
 node daily/2026-12-08-mu-torere-harbor-signal/game-logic.test.js
 node daily/2026-12-07-len-choa-courtyard/game-logic.test.js
 node daily/2026-12-06-three-mens-morris-newsprint/game-logic.test.js
