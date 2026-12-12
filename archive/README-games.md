@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 아치 · 도자기 창
+
+![석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 한 줄로 잇는 아치 게임판](../daily/2026-11-27-achi-ceramic-window/screenshot.png)
+
+[게임 파일](../daily/2026-11-27-achi-ceramic-window/index.html) · [모바일 화면](../daily/2026-11-27-achi-ceramic-window/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-27-achi-ceramic-window/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-27 | 아치 · 도자기 창 | 석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 이웃 칸으로 옮겨 세 장을 먼저 잇는 가나 고전 아치입니다. |
+
 ### 바그 찰 · 조류 해도
 
 ![청록 인쇄 해도 위 5×5 격자에서 산호색 호랑이와 흰 염소 말을 움직이는 바그 찰 게임판](../daily/2026-11-26-konane-tide-chart/screenshot.png)
