@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 거위 게임 · 강물 인쇄소
+
+![하늘빛 강물 인쇄소의 굽이치는 24칸 수로에서 붉은 거위와 연두 거위를 강 어귀로 보내는 거위 게임판](../daily/2026-11-28-goose-river-print/screenshot.png)
+
+[게임 파일](../daily/2026-11-28-goose-river-print/index.html) · [모바일 화면](../daily/2026-11-28-goose-river-print/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-28-goose-river-print/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-11-28 | 거위 게임 · 강물 인쇄소 | 하늘빛 실크스크린 강 지도에서 주사위를 굴려 24번 강 어귀에 먼저 닿는 유럽 고전 거위 게임입니다. |
+
 ### 아치 · 도자기 창
 
 ![석회 벽의 원형 도자기 창에서 푸른 유약과 살구 유약 타일을 한 줄로 잇는 아치 게임판](../daily/2026-11-27-achi-ceramic-window/screenshot.png)

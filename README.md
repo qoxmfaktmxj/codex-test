@@ -8,6 +8,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-13 | [라인스 오브 액션 · 감귤 코트](daily/2026-12-13-lines-of-action-citrus-court/index.html) | 라임 고무 코트에서 같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다. |
 | 2026-12-12 | [살타 · 강변 계단](daily/2026-12-12-salta-river-steps/index.html) | 물빛 강변의 커다란 마름모 콘크리트 계단에서 산호·남색 말을 뛰어넘어 반대편 물가로 먼저 보내는 고전 살타입니다. |
 | 2026-12-11 | [브리지트 · 햇살 직조판](daily/2026-12-11-bridg-it-sunroom-weave/index.html) | 유백색 창가의 5×5 직조점에 산호·코발트 실을 놓아 서로 마주 보는 가장자리를 먼저 잇는 고전 브리지트입니다. |
 | 2026-12-08 | [무 토레레 · 항구 신호륜](daily/2026-12-08-mu-torere-harbor-signal/index.html) | 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
@@ -17,9 +18,14 @@
 | 2026-12-04 | [뉴트론 · 정상 신호](daily/2026-12-04-neutron-summit-signal/index.html) | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
 | 2026-12-03 | [타블루트 · 빙하 협만](daily/2026-12-03-tablut-ice-fjord/index.html) | 서리 낀 협만의 다이아몬드 항로에서 왕을 얼음 항구까지 탈출시키거나 포위하는 바이킹 고전 타블루트입니다. |
 | 2026-11-29 | [수라카르타 · 환승 노선도](daily/2026-11-29-surakarta-metro-map/index.html) | 형광 지하철 노선도에서 환승 고리를 지나 상대 말을 잡는 인도네시아 고전 수라카르타입니다. |
-| 2026-11-28 | [거위 게임 · 강물 인쇄소](daily/2026-11-28-goose-river-print/index.html) | 하늘빛 실크스크린 강 지도에서 주사위를 굴려 24번 강 어귀에 먼저 닿는 유럽 고전 거위 게임입니다. |
 
 ## 최근 게임 화면
+
+### 라인스 오브 액션 · 감귤 코트
+
+![라임 고무 코트의 대각선 8×8 보드에서 주황과 파랑 말을 한 덩어리로 잇는 라인스 오브 액션 게임판](daily/2026-12-13-lines-of-action-citrus-court/screenshot.png)
+
+[게임 파일](daily/2026-12-13-lines-of-action-citrus-court/index.html) · [모바일 화면](daily/2026-12-13-lines-of-action-citrus-court/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-13-lines-of-action-citrus-court/DESIGN.md)
 
 ### 살타 · 강변 계단
 
@@ -76,17 +82,12 @@
 [게임 파일](daily/2026-11-29-surakarta-metro-map/index.html) · [모바일 화면](daily/2026-11-29-surakarta-metro-map/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-29-surakarta-metro-map/DESIGN.md)
 
 
-### 거위 게임 · 강물 인쇄소
-
-![하늘빛 강물 인쇄소의 굽이치는 24칸 수로에서 붉은 거위와 연두 거위를 강 어귀로 보내는 거위 게임판](daily/2026-11-28-goose-river-print/screenshot.png)
-
-[게임 파일](daily/2026-11-28-goose-river-print/index.html) · [모바일 화면](daily/2026-11-28-goose-river-print/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-11-28-goose-river-print/DESIGN.md)
-
 ## 테스트
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-13-lines-of-action-citrus-court/game-logic.test.js
 node daily/2026-12-12-salta-river-steps/game-logic.test.js
 node daily/2026-12-11-bridg-it-sunroom-weave/game-logic.test.js
 node daily/2026-12-08-mu-torere-harbor-signal/game-logic.test.js
