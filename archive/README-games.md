@@ -1348,3 +1348,9 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
 | 2026-11-19 | 우르 왕실 경기 · 점토 경주 | 테라코타 점토 경주길에서 남빛과 토빛 말을 로제트 칸으로 이끌어 일곱 말을 먼저 도착시키는 고전 우르 왕실 경기입니다. |
+
+### 수라카르타 · 환승 노선도
+
+![형광 라임과 자홍의 지하철 노선도 고리를 따라 말을 움직이는 수라카르타 게임판](../daily/2026-11-29-surakarta-metro-map/screenshot.png)
+
+[게임 파일](../daily/2026-11-29-surakarta-metro-map/index.html) · [모바일 화면](../daily/2026-11-29-surakarta-metro-map/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-29-surakarta-metro-map/DESIGN.md)
