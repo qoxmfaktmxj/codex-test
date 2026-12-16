@@ -1,0 +1,24 @@
+const assert=require('node:assert/strict');
+const {ROWS,COLS,createGame,legalMoves,move,resetGame}=require('./game-logic');
+
+let game=createGame();
+assert.equal(ROWS,5);
+assert.equal(COLS,6);
+assert.equal(game.turn,'red');
+assert.equal(game.board[0],'red');
+assert.equal(game.board[1],'blue');
+assert.deepEqual(legalMoves(game,0),[6,1]);
+assert.deepEqual(legalMoves(game,1),[]);
+assert.equal(move(game,0,2),game);
+game=move(game,0,1);
+assert.equal(game.board[0],null);
+assert.equal(game.board[1],'red');
+assert.equal(game.turn,'blue');
+assert.equal(game.moves,1);
+game={board:['red','blue',null,null,null,null],turn:'red',moves:9,winner:null,message:''};
+game=move(game,0,1);
+assert.equal(game.winner,'red');
+assert.match(game.message,/승리/);
+assert.equal(move(game,1,0),game);
+assert.deepEqual(resetGame(),createGame());
+console.log('클로버 포스터 인쇄소 로직 테스트 통과');

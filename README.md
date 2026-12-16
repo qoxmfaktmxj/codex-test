@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-16 | [클로버 · 포스터 인쇄소](daily/2026-12-16-clobber-poster-press/index.html) | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
 | 2026-12-14 | [나이트 투어 · 항공우편 지도](daily/2026-12-14-knights-tour-airmail-atlas/index.html) | 기사가 ㄱ자 항로만 따라 25개 도시를 한 번씩 방문하는 고전 나이트 투어입니다. |
 | 2026-12-13 | [라인스 오브 액션 · 감귤 코트](daily/2026-12-13-lines-of-action-citrus-court/index.html) | 라임 고무 코트에서 같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다. |
 | 2026-12-12 | [살타 · 강변 계단](daily/2026-12-12-salta-river-steps/index.html) | 물빛 강변의 커다란 마름모 콘크리트 계단에서 산호·남색 말을 뛰어넘어 반대편 물가로 먼저 보내는 고전 살타입니다. |
@@ -16,10 +17,15 @@
 | 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
 | 2026-12-05 | [아마존 · 리소 정원](daily/2026-12-05-amazons-riso-garden/index.html) | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
 | 2026-12-04 | [뉴트론 · 정상 신호](daily/2026-12-04-neutron-summit-signal/index.html) | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
-| 2026-12-03 | [타블루트 · 빙하 협만](daily/2026-12-03-tablut-ice-fjord/index.html) | 서리 낀 협만의 다이아몬드 항로에서 왕을 얼음 항구까지 탈출시키거나 포위하는 바이킹 고전 타블루트입니다. |
 ndexd
 
 ## 최근 게임 화면
+### 클로버 · 포스터 인쇄소
+
+![크림 벽의 형광 실크스크린 포스터 위에서 붉은색과 코발트색 잉크 말을 덮는 클로버 게임판](daily/2026-12-16-clobber-poster-press/screenshot.png)
+
+[게임 파일](daily/2026-12-16-clobber-poster-press/index.html) · [모바일 화면](daily/2026-12-16-clobber-poster-press/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-16-clobber-poster-press/DESIGN.md)
+
 ### 나이트 투어 · 항공우편 지도
 
 ![청록 항공 지도 위 기울어진 5×5 도시 격자에서 기사가 항로를 잇는 나이트 투어 게임판](daily/2026-12-14-knights-tour-airmail-atlas/screenshot.png)
@@ -75,25 +81,13 @@ ndexd
 
 [게임 파일](daily/2026-12-04-neutron-summit-signal/index.html) · [모바일 화면](daily/2026-12-04-neutron-summit-signal/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-04-neutron-summit-signal/DESIGN.md)
 
-### 타블루트 · 빙하 협만
-
-![서리 낀 협만 지도 위 45도 다이아몬드 9×9 항로에서 검푸른 공격대와 황토 수비대를 움직이는 타블루트 게임판](daily/2026-12-03-tablut-ice-fjord/screenshot.png)
-
-[게임 파일](daily/2026-12-03-tablut-ice-fjord/index.html) · [모바일 화면](daily/2026-12-03-tablut-ice-fjord/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-03-tablut-ice-fjord/DESIGN.md)
-
-### 수라카르타 · 환승 노선도
-
-ndexd
-
-ndexd
-
-
 ## 테스트
-node daily/2026-12-14-knights-tour-airmail-atlas/game-logic.test.js
+node daily/2026-12-16-clobber-poster-press/game-logic.test.js
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
 
 ```bash
+node daily/2026-12-16-clobber-poster-press/game-logic.test.js
 node daily/2026-12-13-lines-of-action-citrus-court/game-logic.test.js
 node daily/2026-12-12-salta-river-steps/game-logic.test.js
 node daily/2026-12-11-bridg-it-sunroom-weave/game-logic.test.js
