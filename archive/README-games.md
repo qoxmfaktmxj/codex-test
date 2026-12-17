@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 뉴트론 · 정상 신호
+
+![밝은 산악 관측 전표의 주홍과 코발트 신호말 사이에서 회전하는 중성자를 움직이는 5×5 뉴트론 게임판](../daily/2026-12-04-neutron-summit-signal/screenshot.png)
+
+[게임 파일](../daily/2026-12-04-neutron-summit-signal/index.html) · [모바일 화면](../daily/2026-12-04-neutron-summit-signal/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-04-neutron-summit-signal/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-04 | 뉴트론 · 정상 신호 | 밝은 산악 관측 전표의 5×5 신호판에서 중성자를 내 관측선으로 미끄러뜨리는 고전 뉴트론입니다. |
+
 ### 타블루트 · 빙하 협만
 
 ![서리 낀 협만 지도 위 45도 다이아몬드 9×9 항로에서 검푸른 공격대와 황토 수비대를 움직이는 타블루트 게임판](../daily/2026-12-03-tablut-ice-fjord/screenshot.png)

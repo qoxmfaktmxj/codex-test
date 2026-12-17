@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict');
+const {createGame,step,remainingDots,DIRECTIONS}=require('./game-logic');
+
+let game=createGame();
+assert.equal(game.player.x,1);
+assert.equal(game.player.y,1);
+assert.equal(remainingDots(game),41);
+assert.equal(step(game,DIRECTIONS.left),game);
+game=step(game,DIRECTIONS.right);
+assert.deepEqual(game.player,{x:2,y:1});
+assert.equal(game.score,10);
+assert.equal(remainingDots(game),40);
+const trapped={...game,ghost:{x:2,y:1},dots:[],over:false};
+assert.equal(step(trapped,DIRECTIONS.down).over,true);
+const crossing={...game,player:{x:8,y:7},ghost:{x:9,y:7},ghostDirection:'left',over:false};
+assert.equal(step(crossing,DIRECTIONS.right).over,true);
+const last={...game,dots:[{x:3,y:1}],ghost:{x:9,y:7},over:false};
+assert.equal(step(last,DIRECTIONS.right).won,true);
+assert.match(step(last,DIRECTIONS.right).message,/완주/);
+console.log('팩맨 유리벽 미로 로직 테스트 통과');
