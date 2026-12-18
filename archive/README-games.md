@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 아마존 · 리소 정원
+
+![크림 인쇄지 위 초록 격자 정원에서 산호와 먹빛 정원사가 길을 막는 6×6 아마존 게임판](../daily/2026-12-05-amazons-riso-garden/screenshot.png)
+
+[게임 파일](../daily/2026-12-05-amazons-riso-garden/index.html) · [모바일 화면](../daily/2026-12-05-amazons-riso-garden/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-05-amazons-riso-garden/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-05 | 아마존 · 리소 정원 | 크림 종이 정원에서 정원사를 움직인 뒤 화살로 길을 막아 상대를 고립시키는 고전 아마존입니다. |
+
 ### 뉴트론 · 정상 신호
 
 ![밝은 산악 관측 전표의 주홍과 코발트 신호말 사이에서 회전하는 중성자를 움직이는 5×5 뉴트론 게임판](../daily/2026-12-04-neutron-summit-signal/screenshot.png)

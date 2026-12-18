@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict');
+const {createGame,roll,scoreFrame,resetGame}=require('./game-logic');
+
+let game=createGame();
+assert.equal(game.frame,1);
+assert.equal(game.roll,1);
+assert.equal(game.pins.length,10);
+assert.equal(scoreFrame([7,2]),9);
+assert.equal(scoreFrame([10]),10);
+game=roll(game,7);
+assert.equal(game.pins.length,3);
+assert.equal(game.roll,2);
+game=roll(game,3);
+assert.equal(game.frame,2);
+assert.equal(game.roll,1);
+assert.equal(game.frames[0].score,10);
+assert.equal(roll(game,11),game);
+for(let i=0;i<18;i++) game=roll(game,0);
+assert.equal(game.over,true);
+assert.match(game.message,/게임 종료/);
+assert.deepEqual(resetGame(),createGame());
+console.log('텐핀 볼링 스코어 레인 로직 테스트 통과');
