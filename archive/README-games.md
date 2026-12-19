@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 세 남자 모리스 · 활자 경기면
+
+![크림 뉴스프린트의 큼직한 3×3 활자 격자에서 먹빛과 주홍 활자를 옮기는 세 남자 모리스 게임판](../daily/2026-12-06-three-mens-morris-newsprint/screenshot.png)
+
+[게임 파일](../daily/2026-12-06-three-mens-morris-newsprint/index.html) · [모바일 화면](../daily/2026-12-06-three-mens-morris-newsprint/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-06-three-mens-morris-newsprint/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-06 | 세 남자 모리스 · 활자 경기면 | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
+
 ### 아마존 · 리소 정원
 
 ![크림 인쇄지 위 초록 격자 정원에서 산호와 먹빛 정원사가 길을 막는 6×6 아마존 게임판](../daily/2026-12-05-amazons-riso-garden/screenshot.png)

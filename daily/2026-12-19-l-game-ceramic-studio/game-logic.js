@@ -1,0 +1,11 @@
+(function(root,factory){const api=factory();if(typeof module!=='undefined')module.exports=api;root.LGameLogic=api;})(globalThis,function(){
+ const cells=Array.from({length:16},(_,i)=>i), key=a=>a.slice().sort((x,y)=>x-y).join(',');
+ const shapes=[[[0,0],[1,0],[2,0],[2,1]],[[0,0],[0,1],[0,2],[1,0]],[[0,0],[0,1],[1,1],[2,1]],[[0,2],[1,0],[1,1],[1,2]],[[0,0],[0,1],[1,0],[2,0]],[[0,0],[1,0],[1,1],[1,2]],[[0,1],[1,1],[2,0],[2,1]],[[0,0],[0,1],[0,2],[1,2]]];
+ const placements=()=>{const out=new Map();shapes.forEach(shape=>{const h=Math.max(...shape.map(p=>p[0])),w=Math.max(...shape.map(p=>p[1]));for(let r=0;r<4-h;r++)for(let c=0;c<4-w;c++){const p=shape.map(([y,x])=>(r+y)*4+c+x).sort((a,b)=>a-b);out.set(key(p),p);}});return [...out.values()];};
+ const createGame=()=>({turn:'blue',phase:'l',blue:[0,4,8,9],red:[6,7,11,15],neutrals:[5,10],moves:0,over:false,message:'파란 L 조각을 새 자리로 옮기세요'});
+ const legalLPlacements=(game,player)=>{const mine=game[player],blocked=[...game[player==='blue'?'red':'blue'],...game.neutrals];return placements().filter(p=>key(p)!==key(mine)&&!p.some(cell=>blocked.includes(cell)));};
+ const moveL=(game,player,candidate)=>{if(game.over||game.phase!=='l'||game.turn!==player||!legalLPlacements(game,player).some(p=>key(p)===key(candidate)))return game;return {...game,[player]:candidate.slice().sort((a,b)=>a-b),phase:'neutral',message:'회색 구슬 하나를 빈 칸으로 옮기거나 건너뛰세요'};};
+ const moveNeutral=(game,to,from=game.neutrals[0])=>{if(game.over||game.phase!=='neutral'||!game.neutrals.includes(from)||!Number.isInteger(to)||to<0||to>15||game.blue.includes(to)||game.red.includes(to)||game.neutrals.includes(to))return game;return {...game,neutrals:game.neutrals.map(cell=>cell===from?to:cell),message:'구슬을 옮겼습니다 · 턴을 넘기세요'};};
+ const endTurn=game=>{if(game.over||game.phase!=='neutral')return game;const next=game.turn==='blue'?'red':'blue', probe={...game,turn:next,phase:'l'};const over=!legalLPlacements(probe,next).length;return {...probe,moves:game.moves+1,over,message:over?`${next==='blue'?'파랑':'빨강'}은 움직일 곳이 없습니다 · ${game.turn==='blue'?'파랑':'빨강'} 승리!`:`${next==='blue'?'파란':'빨간'} L 조각을 새 자리로 옮기세요`};};
+ return {createGame,legalLPlacements,moveL,moveNeutral,endTurn,resetGame:createGame};
+});

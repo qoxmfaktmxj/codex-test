@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-19 | [L 게임 · 도자기 작업대](daily/2026-12-19-l-game-ceramic-studio/index.html) | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
 | 2026-12-18 | [텐핀 볼링 · 스코어 레인](daily/2026-12-18-ten-pin-bowling/index.html) | 크림 비닐 레인에서 공을 굴려 열 프레임의 핀을 쓰러뜨리는 고전 텐핀 볼링입니다. |
 | 2026-12-17 | [팩맨 · 유리벽 미로](daily/2026-12-17-pacman-glass-maze/index.html) | 맑은 청록 유리 블록 미로에서 방향키와 조작판으로 빛 점을 모두 모으는 고전 팩맨입니다. |
 | 2026-12-16 | [클로버 · 포스터 인쇄소](daily/2026-12-16-clobber-poster-press/index.html) | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
@@ -16,10 +17,15 @@
 | 2026-12-11 | [브리지트 · 햇살 직조판](daily/2026-12-11-bridg-it-sunroom-weave/index.html) | 유백색 창가의 5×5 직조점에 산호·코발트 실을 놓아 서로 마주 보는 가장자리를 먼저 잇는 고전 브리지트입니다. |
 | 2026-12-08 | [무 토레레 · 항구 신호륜](daily/2026-12-08-mu-torere-harbor-signal/index.html) | 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
 | 2026-12-07 | [렌 초아 · 햇살 안뜰](daily/2026-12-07-len-choa-courtyard/index.html) | 햇빛 내리쬐는 석회 안뜰의 5×5 돌판에서 사자 둘이 사냥꾼을 뛰어넘어 포획하고, 사냥꾼은 사자를 봉쇄하는 캄보디아 고전 렌 초아입니다. |
-| 2026-12-06 | [세 남자 모리스 · 활자 경기면](daily/2026-12-06-three-mens-morris-newsprint/index.html) | 막 찍어낸 뉴스프린트의 3×3 활자판에서 먹빛과 주홍 말을 이웃 칸으로 옮겨 한 줄을 먼저 잇는 고전 세 남자 모리스입니다. |
 ndexd
 
 ## 최근 게임 화면
+### L 게임 · 도자기 작업대
+
+![옅은 청회색 도자기 작업대의 커다란 4×4 유약 타일에서 코발트와 테라코타 L 조각을 옮기는 L 게임판](daily/2026-12-19-l-game-ceramic-studio/screenshot.png)
+
+[게임 파일](daily/2026-12-19-l-game-ceramic-studio/index.html) · [모바일 화면](daily/2026-12-19-l-game-ceramic-studio/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-19-l-game-ceramic-studio/DESIGN.md)
+
 ### 텐핀 볼링 · 스코어 레인
 
 ![크림 비닐 볼링 레인에서 청록 공으로 빨강 핀을 쓰러뜨리는 텐핀 볼링 게임판](daily/2026-12-18-ten-pin-bowling/screenshot.png)
@@ -75,13 +81,8 @@ ndexd
 
 [게임 파일](daily/2026-12-07-len-choa-courtyard/index.html) · [모바일 화면](daily/2026-12-07-len-choa-courtyard/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-07-len-choa-courtyard/DESIGN.md)
 
-### 세 남자 모리스 · 활자 경기면
-
-![크림 뉴스프린트의 큼직한 3×3 활자 격자에서 먹빛과 주홍 활자를 옮기는 세 남자 모리스 게임판](daily/2026-12-06-three-mens-morris-newsprint/screenshot.png)
-
-[게임 파일](daily/2026-12-06-three-mens-morris-newsprint/index.html) · [모바일 화면](daily/2026-12-06-three-mens-morris-newsprint/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-06-three-mens-morris-newsprint/DESIGN.md)
-
 ## 테스트
+node daily/2026-12-19-l-game-ceramic-studio/game-logic.test.js
 node daily/2026-12-18-ten-pin-bowling/game-logic.test.js
 
 로직 테스트는 Node.js 내장 모듈만 사용합니다.
@@ -95,7 +96,6 @@ node daily/2026-12-12-salta-river-steps/game-logic.test.js
 node daily/2026-12-11-bridg-it-sunroom-weave/game-logic.test.js
 node daily/2026-12-08-mu-torere-harbor-signal/game-logic.test.js
 node daily/2026-12-07-len-choa-courtyard/game-logic.test.js
-node daily/2026-12-06-three-mens-morris-newsprint/game-logic.test.js
 node daily/2026-12-04-neutron-summit-signal/game-logic.test.js
 node daily/2026-12-03-tablut-ice-fjord/game-logic.test.js
 ndexd

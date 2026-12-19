@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict');
+const {createGame,legalLPlacements,moveL,moveNeutral,endTurn,resetGame}=require('./game-logic');
+
+let game=createGame();
+assert.equal(game.turn,'blue');
+assert.equal(game.blue.length,4);
+assert.equal(game.red.length,4);
+assert.equal(legalLPlacements(game,'blue').length>0,true);
+assert.deepEqual(moveL(game,'blue',[0,1,2,3]),game);
+const placement=legalLPlacements(game,'blue')[0];
+game=moveL(game,'blue',placement);
+assert.deepEqual(game.blue,placement);
+assert.equal(game.phase,'neutral');
+assert.deepEqual(moveNeutral(game,placement[0]),game);
+const empty=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].find(cell=>!game.blue.includes(cell)&&!game.red.includes(cell)&&!game.neutrals.includes(cell));
+game=moveNeutral(game,empty);
+assert.equal(game.neutrals.includes(empty),true);
+let second=createGame();
+second=moveL(second,'blue',legalLPlacements(second,'blue')[0]);
+second=moveNeutral(second,0,second.neutrals[1]);
+assert.equal(second.neutrals.includes(0),true);
+game=endTurn(game);
+assert.equal(game.turn,'red');
+assert.equal(game.phase,'l');
+assert.deepEqual(resetGame(),createGame());
+console.log('L 게임 도자기 작업대 로직 테스트 통과');
