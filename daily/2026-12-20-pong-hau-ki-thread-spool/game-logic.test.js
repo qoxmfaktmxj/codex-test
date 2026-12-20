@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {createGame,legalMoves,movePiece,resetGame}=require('./game-logic');
+let game=createGame();
+assert.equal(game.turn,'red');
+assert.deepEqual(legalMoves(game,0),[2]);
+assert.deepEqual(movePiece(game,0,1),game);
+game=movePiece(game,0,2);
+assert.equal(game.board[2],'red');
+assert.equal(game.turn,'blue');
+const trapped={board:['red','red','blue','blue',null],turn:'blue',over:false,winner:null,message:''};
+assert.equal(legalMoves(trapped,3).length,0);
+const finished=movePiece({board:['red','red',null,'blue','blue'],turn:'blue',over:false,winner:null,message:''},3,2);
+assert.equal(finished.over,true);
+assert.equal(finished.winner,'blue');
+assert.deepEqual(resetGame(),createGame());
+console.log('퐁하우키 실타래 방 로직 테스트 통과');

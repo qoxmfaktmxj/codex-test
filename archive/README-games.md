@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 렌 초아 · 햇살 안뜰
+
+![테라코타 줄눈의 밝은 석회 안뜰에서 주홍 사자와 청록 사냥꾼이 맞서는 5×5 렌 초아 돌판](../daily/2026-12-07-len-choa-courtyard/screenshot.png)
+
+[게임 파일](../daily/2026-12-07-len-choa-courtyard/index.html) · [모바일 화면](../daily/2026-12-07-len-choa-courtyard/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-07-len-choa-courtyard/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-07 | 렌 초아 · 햇살 안뜰 | 햇빛 내리쬐는 석회 안뜰의 5×5 돌판에서 사자 둘이 사냥꾼을 뛰어넘어 포획하고, 사냥꾼은 사자를 봉쇄하는 캄보디아 고전 렌 초아입니다. |
+
 ### 세 남자 모리스 · 활자 경기면
 
 ![크림 뉴스프린트의 큼직한 3×3 활자 격자에서 먹빛과 주홍 활자를 옮기는 세 남자 모리스 게임판](../daily/2026-12-06-three-mens-morris-newsprint/screenshot.png)
