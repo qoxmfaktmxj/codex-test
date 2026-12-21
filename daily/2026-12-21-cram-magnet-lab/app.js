@@ -1,0 +1,7 @@
+(()=>{const {SIZE,createGame,legalPlacements,placeDomino}=CramLogic;let game=createGame(),selected=null;const board=document.querySelector('#board'),turn=document.querySelector('#turn'),message=document.querySelector('#message');
+const labels=i=>`${Math.floor(i/SIZE)+1}행 ${i%SIZE+1}열`;
+const render=()=>{const legal=legalPlacements(game),targets=new Set();if(selected!==null)legal.filter(p=>p.includes(selected)).forEach(p=>targets.add(p[0]===selected?p[1]:p[0]));turn.textContent=game.over?`${game.winner==='black'?'검은':'흰'} 승리`:`${game.turn==='black'?'검은':'흰'} 차례`;message.textContent=game.message;board.innerHTML=game.board.map((piece,i)=>`<button type="button" role="gridcell" class="cell ${piece||''}${selected===i?' selected':''}${targets.has(i)?' target':''}" data-cell="${i}" aria-label="${labels(i)}${piece?`, ${piece==='black'?'검은':'흰'} 자석`:targets.has(i)?', 놓을 수 있음':''}">${piece?'<span></span>':''}</button>`).join('');};
+board.addEventListener('click',e=>{const button=e.target.closest('[data-cell]');if(!button||game.over)return;const cell=Number(button.dataset.cell);if(game.board[cell]){selected=null;render();return}if(selected===null){selected=cell;render();return}if(selected===cell){selected=null;render();return}const next=placeDomino(game,selected,cell);if(next!==game){game=next;selected=null;render();return}selected=cell;render();});
+document.querySelector('#reset').onclick=()=>{game=createGame();selected=null;render()};render();
+})();
+

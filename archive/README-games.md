@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 무 토레레 · 항구 신호륜
+
+![청록 밤바다의 방사형 신호륜에서 붉은 부표와 푸른 부표가 중앙 등대 주변 항로를 봉쇄하는 무 토레레 게임판](../daily/2026-12-08-mu-torere-harbor-signal/screenshot.png)
+
+[게임 파일](../daily/2026-12-08-mu-torere-harbor-signal/index.html) · [모바일 화면](../daily/2026-12-08-mu-torere-harbor-signal/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-08-mu-torere-harbor-signal/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-08 | 무 토레레 · 항구 신호륜 | 청록 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
+
 ### 렌 초아 · 햇살 안뜰
 
 ![테라코타 줄눈의 밝은 석회 안뜰에서 주홍 사자와 청록 사냥꾼이 맞서는 5×5 렌 초아 돌판](../daily/2026-12-07-len-choa-courtyard/screenshot.png)

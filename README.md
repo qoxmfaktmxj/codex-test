@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-21 | [크램 · 자석 타일 실험대](daily/2026-12-21-cram-magnet-lab/index.html) | 주황 고무 매트의 7×7 격자에 검은·흰 자석 도미노를 놓아 마지막 자리를 차지하는 고전 크램입니다. |
 | 2026-12-20 | [퐁하우키 · 실타래 방](daily/2026-12-20-pong-hau-ki-thread-spool/index.html) | 캔버스 천의 십자 실길에서 두 실패를 한 칸씩 옮겨 상대의 길을 모두 막는 중국 고전 퐁하우키입니다. |
 | 2026-12-19 | [L 게임 · 도자기 작업대](daily/2026-12-19-l-game-ceramic-studio/index.html) | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
 | 2026-12-18 | [텐핀 볼링 · 스코어 레인](daily/2026-12-18-ten-pin-bowling/index.html) | 크림 비닐 레인에서 공을 굴려 열 프레임의 핀을 쓰러뜨리는 고전 텐핀 볼링입니다. |
@@ -16,10 +17,15 @@
 | 2026-12-13 | [라인스 오브 액션 · 감귤 코트](daily/2026-12-13-lines-of-action-citrus-court/index.html) | 라임 고무 코트에서 같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다. |
 | 2026-12-12 | [살타 · 강변 계단](daily/2026-12-12-salta-river-steps/index.html) | 물빛 강변의 커다란 마름모 콘크리트 계단에서 산호·남색 말을 뛰어넘어 반대편 물가로 먼저 보내는 고전 살타입니다. |
 | 2026-12-11 | [브리지트 · 햇살 직조판](daily/2026-12-11-bridg-it-sunroom-weave/index.html) | 유백색 창가의 5×5 직조점에 산호·코발트 실을 놓아 서로 마주 보는 가장자리를 먼저 잇는 고전 브리지트입니다. |
-| 2026-12-08 | [무 토레레 · 항구 신호륜](daily/2026-12-08-mu-torere-harbor-signal/index.html) | 밤바다의 방사형 항구 신호륜에서 붉은·푸른 부표를 중앙 등대와 이웃 정박점으로 옮겨 상대의 항로를 막는 마오리 고전 무 토레레입니다. |
 ndexd
 
 ## 최근 게임 화면
+### 크램 · 자석 타일 실험대
+
+![주황 고무 매트의 7×7 격자에서 검은 자석 타일을 놓는 크램 게임판](daily/2026-12-21-cram-magnet-lab/screenshot.png)
+
+[게임 파일](daily/2026-12-21-cram-magnet-lab/index.html) · [모바일 화면](daily/2026-12-21-cram-magnet-lab/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-21-cram-magnet-lab/DESIGN.md)
+
 ### 퐁하우키 · 실타래 방
 
 ![캔버스 재봉 상자의 주홍·남청 십자 실길에서 두 쌍의 실패를 옮겨 길을 막는 퐁하우키 게임판](daily/2026-12-20-pong-hau-ki-thread-spool/screenshot.png)
@@ -75,13 +81,8 @@ ndexd
 
 [게임 파일](daily/2026-12-11-bridg-it-sunroom-weave/index.html) · [모바일 화면](daily/2026-12-11-bridg-it-sunroom-weave/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-11-bridg-it-sunroom-weave/DESIGN.md)
 
-### 무 토레레 · 항구 신호륜
-
-![청록 밤바다의 방사형 신호륜에서 붉은 부표와 푸른 부표가 중앙 등대 주변 항로를 봉쇄하는 무 토레레 게임판](daily/2026-12-08-mu-torere-harbor-signal/screenshot.png)
-
-[게임 파일](daily/2026-12-08-mu-torere-harbor-signal/index.html) · [모바일 화면](daily/2026-12-08-mu-torere-harbor-signal/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-08-mu-torere-harbor-signal/DESIGN.md)
-
 ## 테스트
+node daily/2026-12-21-cram-magnet-lab/game-logic.test.js
 node daily/2026-12-20-pong-hau-ki-thread-spool/game-logic.test.js
 node daily/2026-12-19-l-game-ceramic-studio/game-logic.test.js
 node daily/2026-12-18-ten-pin-bowling/game-logic.test.js

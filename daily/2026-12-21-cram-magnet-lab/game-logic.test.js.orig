@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {createGame,legalPlacements,placeDomino,resetGame}=require('./game-logic');
+let game=createGame();
+assert.equal(game.turn,'black');
+assert.equal(game.board.length,49);
+assert.equal(legalPlacements(game).length,84);
+assert.deepEqual(placeDomino(game,0,2),game);
+game=placeDomino(game,0,1);
+assert.equal(game.board[0],'black');
+assert.equal(game.board[1],'black');
+assert.equal(game.turn,'white');
+const nearlyDone={board:Array(49).fill('black'),turn:'white',over:false,winner:null,message:''};
+nearlyDone.board[47]=null; nearlyDone.board[48]=null;
+const finished=placeDomino(nearlyDone,47,48);
+assert.equal(finished.over,true);
+assert.equal(finished.winner,'white');
