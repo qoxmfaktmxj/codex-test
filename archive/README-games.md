@@ -2,6 +2,16 @@
 
 메인 README가 길어지지 않도록 이전 게임 설명과 화면을 보관합니다.
 
+### 브리지트 · 햇살 직조판
+
+![유백색 창가의 커다란 5×5 직조점에 산호와 코발트 실을 놓아 길을 잇는 브리지트 게임판](../daily/2026-12-11-bridg-it-sunroom-weave/screenshot.png)
+
+[게임 파일](../daily/2026-12-11-bridg-it-sunroom-weave/index.html) · [모바일 화면](../daily/2026-12-11-bridg-it-sunroom-weave/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-11-bridg-it-sunroom-weave/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-11 | 브리지트 · 햇살 직조판 | 유백색 창가의 5×5 직조점에 산호·코발트 실을 놓아 서로 마주 보는 가장자리를 먼저 잇는 고전 브리지트입니다. |
+
 ### 무 토레레 · 항구 신호륜
 
 ![청록 밤바다의 방사형 신호륜에서 붉은 부표와 푸른 부표가 중앙 등대 주변 항로를 봉쇄하는 무 토레레 게임판](../daily/2026-12-08-mu-torere-harbor-signal/screenshot.png)
