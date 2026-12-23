@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-23 | [단어 사다리 · 활자 계단](daily/2026-12-23-word-ladder-type-stairs/index.html) | 미색 종이 위 세로 활자 무대에서 한 글자씩 바꿔 목표 단어에 닿는 고전 단어 사다리입니다. |
 | 2026-12-22 | [사밭 코노 · 바틱 안뜰](daily/2026-12-22-four-field-kono-batik-courtyard/index.html) | 민트 바틱 안뜰의 4×4 판에서 말을 대각선 앞으로 옮겨 맞은편 줄에 먼저 닿는 고전 사밭 코노입니다. |
 | 2026-12-21 | [크램 · 자석 타일 실험대](daily/2026-12-21-cram-magnet-lab/index.html) | 주황 고무 매트의 7×7 격자에 검은·흰 자석 도미노를 놓아 마지막 자리를 차지하는 고전 크램입니다. |
 | 2026-12-20 | [퐁하우키 · 실타래 방](daily/2026-12-20-pong-hau-ki-thread-spool/index.html) | 캔버스 천의 십자 실길에서 두 실패를 한 칸씩 옮겨 상대의 길을 모두 막는 중국 고전 퐁하우키입니다. |
@@ -16,9 +17,14 @@
 | 2026-12-16 | [클로버 · 포스터 인쇄소](daily/2026-12-16-clobber-poster-press/index.html) | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
 | 2026-12-14 | [나이트 투어 · 항공우편 지도](daily/2026-12-14-knights-tour-airmail-atlas/index.html) | 기사가 ㄱ자 항로만 따라 25개 도시를 한 번씩 방문하는 고전 나이트 투어입니다. |
 | 2026-12-13 | [라인스 오브 액션 · 감귤 코트](daily/2026-12-13-lines-of-action-citrus-court/index.html) | 라임 고무 코트에서 같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다. |
-| 2026-12-12 | [살타 · 강변 계단](daily/2026-12-12-salta-river-steps/index.html) | 물빛 강변의 커다란 마름모 콘크리트 계단에서 산호·남색 말을 뛰어넘어 반대편 물가로 먼저 보내는 고전 살타입니다. |
 
 ## 최근 게임 화면
+### 단어 사다리 · 활자 계단
+
+![미색 종이 위 청색 세로 활자 무대와 벽돌색 목판 규칙과 청색 활자 계단으로 목표 단어에 닿는 단어 사다리 게임판](daily/2026-12-23-word-ladder-type-stairs/screenshot.png)
+
+[게임 파일](daily/2026-12-23-word-ladder-type-stairs/index.html) · [모바일 화면](daily/2026-12-23-word-ladder-type-stairs/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-23-word-ladder-type-stairs/DESIGN.md)
+
 ### 사밭 코노 · 바틱 안뜰
 
 ![민트 바틱 안뜰의 청록 고리와 4×4 타일판에서 주홍과 청록 조약돌을 옮기는 사밭 코노 게임판](daily/2026-12-22-four-field-kono-batik-courtyard/screenshot.png)
@@ -74,13 +80,8 @@
 
 [게임 파일](daily/2026-12-13-lines-of-action-citrus-court/index.html) · [모바일 화면](daily/2026-12-13-lines-of-action-citrus-court/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-13-lines-of-action-citrus-court/DESIGN.md)
 
-### 살타 · 강변 계단
-
-![물빛 강변 위 커다란 마름모 콘크리트 계단에서 산호와 남색 말을 뛰어넘는 살타 게임판](daily/2026-12-12-salta-river-steps/screenshot.png)
-
-[게임 파일](daily/2026-12-12-salta-river-steps/index.html) · [모바일 화면](daily/2026-12-12-salta-river-steps/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-12-salta-river-steps/DESIGN.md)
-
 ## 테스트
+node daily/2026-12-23-word-ladder-type-stairs/game-logic.test.js
 node daily/2026-12-22-four-field-kono-batik-courtyard/game-logic.test.js
 node daily/2026-12-21-cram-magnet-lab/game-logic.test.js
 node daily/2026-12-20-pong-hau-ki-thread-spool/game-logic.test.js

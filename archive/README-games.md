@@ -1424,3 +1424,13 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![형광 라임과 자홍의 지하철 노선도 고리를 따라 말을 움직이는 수라카르타 게임판](../daily/2026-11-29-surakarta-metro-map/screenshot.png)
 
 [게임 파일](../daily/2026-11-29-surakarta-metro-map/index.html) · [모바일 화면](../daily/2026-11-29-surakarta-metro-map/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-11-29-surakarta-metro-map/DESIGN.md)
+
+## 2026-12-12 · 살타 · 강변 계단
+
+| 2026-12-12 | [살타 · 강변 계단](../daily/2026-12-12-salta-river-steps/index.html) | 물빛 강변의 커다란 마름모 콘크리트 계단에서 산호·남색 말을 뛰어넘어 반대편 물가로 먼저 보내는 고전 살타입니다. |
+
+### 살타 · 강변 계단
+
+![물빛 강변 위 커다란 마름모 콘크리트 계단에서 산호와 남색 말을 뛰어넘는 살타 게임판](../daily/2026-12-12-salta-river-steps/screenshot.png)
+
+[게임 파일](../daily/2026-12-12-salta-river-steps/index.html) · [모바일 화면](../daily/2026-12-12-salta-river-steps/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-12-salta-river-steps/DESIGN.md)
