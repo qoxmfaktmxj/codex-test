@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {createGame,playAt,legalMoves,resetGame}=require('./game-logic');
+let g=createGame();
+assert.equal(g.board.length,36);assert.equal(g.turn,'red');assert.equal(g.board.filter(x=>x==='red').length,12);
+assert.deepEqual(legalMoves(g,24),[18]);
+g.board[19]='blue';assert.deepEqual(legalMoves(g,24),[18,19]);g.board[19]=null;
+g=playAt(g,24);assert.equal(g.selected,24);g=playAt(g,18);assert.equal(g.board[18],'red');assert.equal(g.board[24],null);assert.equal(g.turn,'blue');
+g={...createGame(),board:Array(36).fill(null),turn:'red'};g.board[6]='red';g=playAt(g,6);g=playAt(g,0);assert.equal(g.winner,'red');assert.equal(g.over,true);
+g={...createGame(),board:Array(36).fill(null),turn:'red'};g.board[24]='red';g.board[19]='blue';g=playAt(g,24);g=playAt(g,19);assert.equal(g.winner,'red');assert.equal(g.over,true);
+assert.deepEqual(playAt(g,0),g);assert.deepEqual(resetGame(),createGame());
+console.log('브레이크스루 신호 타일 로직 테스트 통과');

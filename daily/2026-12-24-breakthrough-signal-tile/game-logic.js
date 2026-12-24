@@ -1,0 +1,7 @@
+(function(root,factory){const api=factory();if(typeof module==='object')module.exports=api;root.BreakthroughGame=api;})(typeof window!=='undefined'?window:globalThis,function(){
+  const N=6, inside=(i)=>i>=0&&i<N*N;
+  function createGame(){const board=Array(N*N).fill(null);for(let r=0;r<2;r++)for(let c=0;c<N;c++)board[r*N+c]='blue';for(let r=4;r<6;r++)for(let c=0;c<N;c++)board[r*N+c]='red';return {board,turn:'red',selected:null,over:false,winner:null};}
+  function legalMoves(g,i){if(g.over||g.board[i]!==g.turn)return [];const r=Math.floor(i/N),c=i%N,step=g.turn==='red'?-1:1,targets=[];const forward=(r+step)*N+c;if(inside(forward)&&!g.board[forward])targets.push(forward);for(const dc of [-1,1]){const nr=r+step,nc=c+dc,j=nr*N+nc;if(nr>=0&&nr<N&&nc>=0&&nc<N&&g.board[j]&&g.board[j]!==g.turn)targets.push(j);}return targets;}
+  function playAt(g,i){if(g.over||!inside(i))return g;if(g.selected===null){return g.board[i]===g.turn?{...g,selected:i}:g;}if(i===g.selected)return {...g,selected:null};const moves=legalMoves(g,g.selected);if(!moves.includes(i)){return g.board[i]===g.turn?{...g,selected:i}:g;}const board=g.board.slice();board[i]=g.turn;board[g.selected]=null;const row=Math.floor(i/N),won=(g.turn==='red'&&row===0)||(g.turn==='blue'&&row===N-1)||!board.includes(g.turn==='red'?'blue':'red');return {...g,board,selected:null,over:won,winner:won?g.turn:null,turn:won?g.turn:(g.turn==='red'?'blue':'red')};}
+  return {createGame,playAt,legalMoves,resetGame:createGame,N};
+});

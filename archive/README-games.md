@@ -1434,3 +1434,11 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![물빛 강변 위 커다란 마름모 콘크리트 계단에서 산호와 남색 말을 뛰어넘는 살타 게임판](../daily/2026-12-12-salta-river-steps/screenshot.png)
 
 [게임 파일](../daily/2026-12-12-salta-river-steps/index.html) · [모바일 화면](../daily/2026-12-12-salta-river-steps/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-12-salta-river-steps/DESIGN.md)
+
+## 2026-12-13 · 라인스 오브 액션 · 감귤 코트
+
+같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다.
+
+![라임 고무 코트의 대각선 8×8 보드에서 주황과 파랑 말을 한 덩어리로 잇는 라인스 오브 액션 게임판](../daily/2026-12-13-lines-of-action-citrus-court/screenshot.png)
+
+[게임 파일](../daily/2026-12-13-lines-of-action-citrus-court/index.html) · [모바일 화면](../daily/2026-12-13-lines-of-action-citrus-court/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-13-lines-of-action-citrus-court/DESIGN.md)

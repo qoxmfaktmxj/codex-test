@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-24 | [브레이크스루 · 신호 타일](daily/2026-12-24-breakthrough-signal-tile/index.html) | 청사진 신호판의 기울어진 6×6 격자에서 빨강·파랑 신호를 전진시켜 상대편 끝 줄에 먼저 도달하거나 마지막 상대 신호를 잡는 고전 브레이크스루입니다. |
 | 2026-12-23 | [단어 사다리 · 활자 계단](daily/2026-12-23-word-ladder-type-stairs/index.html) | 미색 종이 위 세로 활자 무대에서 한 글자씩 바꿔 목표 단어에 닿는 고전 단어 사다리입니다. |
 | 2026-12-22 | [사밭 코노 · 바틱 안뜰](daily/2026-12-22-four-field-kono-batik-courtyard/index.html) | 민트 바틱 안뜰의 4×4 판에서 말을 대각선 앞으로 옮겨 맞은편 줄에 먼저 닿는 고전 사밭 코노입니다. |
 | 2026-12-21 | [크램 · 자석 타일 실험대](daily/2026-12-21-cram-magnet-lab/index.html) | 주황 고무 매트의 7×7 격자에 검은·흰 자석 도미노를 놓아 마지막 자리를 차지하는 고전 크램입니다. |
@@ -16,9 +17,14 @@
 | 2026-12-17 | [팩맨 · 유리벽 미로](daily/2026-12-17-pacman-glass-maze/index.html) | 맑은 청록 유리 블록 미로에서 방향키와 조작판으로 빛 점을 모두 모으는 고전 팩맨입니다. |
 | 2026-12-16 | [클로버 · 포스터 인쇄소](daily/2026-12-16-clobber-poster-press/index.html) | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
 | 2026-12-14 | [나이트 투어 · 항공우편 지도](daily/2026-12-14-knights-tour-airmail-atlas/index.html) | 기사가 ㄱ자 항로만 따라 25개 도시를 한 번씩 방문하는 고전 나이트 투어입니다. |
-| 2026-12-13 | [라인스 오브 액션 · 감귤 코트](daily/2026-12-13-lines-of-action-citrus-court/index.html) | 라임 고무 코트에서 같은 줄의 말 수만큼 이동해 내 말을 하나로 연결하는 고전 라인스 오브 액션입니다. |
 
 ## 최근 게임 화면
+### 브레이크스루 · 신호 타일
+
+![푸른 회색 청사진 위 기울어진 6×6 에나멜 신호 타일에서 주홍과 청색 신호등 말을 전진시키는 브레이크스루 게임판](daily/2026-12-24-breakthrough-signal-tile/screenshot.png)
+
+[게임 파일](daily/2026-12-24-breakthrough-signal-tile/index.html) · [모바일 화면](daily/2026-12-24-breakthrough-signal-tile/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-24-breakthrough-signal-tile/DESIGN.md)
+
 ### 단어 사다리 · 활자 계단
 
 ![미색 종이 위 청색 세로 활자 무대와 벽돌색 목판 규칙과 청색 활자 계단으로 목표 단어에 닿는 단어 사다리 게임판](daily/2026-12-23-word-ladder-type-stairs/screenshot.png)
@@ -73,14 +79,8 @@
 
 [게임 파일](daily/2026-12-14-knights-tour-airmail-atlas/index.html) · [모바일 화면](daily/2026-12-14-knights-tour-airmail-atlas/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-14-knights-tour-airmail-atlas/DESIGN.md)
 
-
-### 라인스 오브 액션 · 감귤 코트
-
-![라임 고무 코트의 대각선 8×8 보드에서 주황과 파랑 말을 한 덩어리로 잇는 라인스 오브 액션 게임판](daily/2026-12-13-lines-of-action-citrus-court/screenshot.png)
-
-[게임 파일](daily/2026-12-13-lines-of-action-citrus-court/index.html) · [모바일 화면](daily/2026-12-13-lines-of-action-citrus-court/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-13-lines-of-action-citrus-court/DESIGN.md)
-
 ## 테스트
+node daily/2026-12-24-breakthrough-signal-tile/game-logic.test.js
 node daily/2026-12-23-word-ladder-type-stairs/game-logic.test.js
 node daily/2026-12-22-four-field-kono-batik-courtyard/game-logic.test.js
 node daily/2026-12-21-cram-magnet-lab/game-logic.test.js
