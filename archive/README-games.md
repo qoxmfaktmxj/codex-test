@@ -1442,3 +1442,11 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![라임 고무 코트의 대각선 8×8 보드에서 주황과 파랑 말을 한 덩어리로 잇는 라인스 오브 액션 게임판](../daily/2026-12-13-lines-of-action-citrus-court/screenshot.png)
 
 [게임 파일](../daily/2026-12-13-lines-of-action-citrus-court/index.html) · [모바일 화면](../daily/2026-12-13-lines-of-action-citrus-court/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-13-lines-of-action-citrus-court/DESIGN.md)
+
+## 2026-12-14 · 나이트 투어 · 항공우편 지도
+
+기사가 ㄱ자 항로만 따라 25개 도시를 한 번씩 방문하는 고전 나이트 투어입니다.
+
+![청록 항공 지도 위 기울어진 5×5 도시 격자에서 기사가 항로를 잇는 나이트 투어 게임판](../daily/2026-12-14-knights-tour-airmail-atlas/screenshot.png)
+
+[게임 파일](../daily/2026-12-14-knights-tour-airmail-atlas/index.html) · [모바일 화면](../daily/2026-12-14-knights-tour-airmail-atlas/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-14-knights-tour-airmail-atlas/DESIGN.md)

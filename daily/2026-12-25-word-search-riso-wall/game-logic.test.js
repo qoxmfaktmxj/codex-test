@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const {createGame,lineBetween,submitLine,resetGame}=require('./game-logic');
+let g=createGame();
+assert.equal(g.grid.length,64);assert.equal(g.found.length,0);assert.equal(g.over,false);
+assert.deepEqual(lineBetween(0,3),[0,1,2,3]);assert.deepEqual(lineBetween(0,24),[0,8,16,24]);assert.deepEqual(lineBetween(0,27),[0,9,18,27]);assert.deepEqual(lineBetween(0,10),[]);
+g=submitLine(g,0,1);assert.deepEqual(g.found,['별빛']);assert.equal(g.message,'「별빛」을 찾았어요.');
+assert.equal(submitLine(g,0,1).found.length,1);
+g=submitLine(g,7,31);assert.deepEqual(g.found,['별빛','노을바람']);
+g=submitLine(g,5,9);assert.equal(g.message,'목록에 없는 낱말이에요.');
+let won=createGame();[[0,1],[7,31],[56,58],[16,40]].forEach(([a,b])=>won=submitLine(won,a,b));assert.equal(won.over,true);assert.equal(won.message,'모든 낱말을 찾았어요!');
+assert.deepEqual(resetGame(),createGame());
+console.log('단어 찾기 리소 벽화 로직 테스트 통과');
