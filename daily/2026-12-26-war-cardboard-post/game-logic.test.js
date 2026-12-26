@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {createGame,drawRound,resetGame}=require('./game-logic');
+let game=createGame([9,2,7],[5,8,1]);
+assert.equal(game.player.length,3);assert.equal(game.computer.length,3);assert.equal(game.pot.length,0);
+game=drawRound(game);assert.equal(game.player.length,4);assert.equal(game.computer.length,2);assert.equal(game.last.player,9);assert.equal(game.last.computer,5);assert.equal(game.message,'내 카드가 이겼어요!');
+let lost=drawRound(createGame([1],[8]));assert.equal(lost.over,true);assert.equal(lost.winner,'computer');
+let tied=drawRound(createGame([4,9],[4,1]));assert.equal(tied.player.length,1);assert.equal(tied.computer.length,1);assert.deepEqual(tied.pot,[4,4]);assert.equal(tied.message,'같은 숫자예요. 다음 배달에서 승부를 가릅니다.');
+tied=drawRound(tied);assert.deepEqual(tied.player,[4,4,9,1]);assert.equal(tied.computer.length,0);assert.equal(tied.pot.length,0);assert.equal(tied.winner,'player');
+let draw=drawRound(createGame([4],[4]));assert.equal(draw.over,true);assert.equal(draw.winner,'draw');assert.equal(draw.message,'두 우편함이 비었어요. 이번 배달은 무승부입니다.');
+assert.deepEqual(drawRound(lost),lost);assert.deepEqual(resetGame([3],[2]),createGame([3],[2]));
+console.log('전쟁 카드 골판지 우편함 로직 테스트 통과');

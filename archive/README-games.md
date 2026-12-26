@@ -1450,3 +1450,14 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![청록 항공 지도 위 기울어진 5×5 도시 격자에서 기사가 항로를 잇는 나이트 투어 게임판](../daily/2026-12-14-knights-tour-airmail-atlas/screenshot.png)
 
 [게임 파일](../daily/2026-12-14-knights-tour-airmail-atlas/index.html) · [모바일 화면](../daily/2026-12-14-knights-tour-airmail-atlas/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-14-knights-tour-airmail-atlas/DESIGN.md)
+
+
+### 클로버 · 포스터 인쇄소
+
+![크림 벽의 형광 실크스크린 포스터 위에서 붉은색과 코발트색 잉크 말을 덮는 클로버 게임판](../daily/2026-12-16-clobber-poster-press/screenshot.png)
+
+[게임 파일](../daily/2026-12-16-clobber-poster-press/index.html) · [모바일 화면](../daily/2026-12-16-clobber-poster-press/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-16-clobber-poster-press/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-16 | 클로버 · 포스터 인쇄소 | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |

@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-26 | [전쟁 카드 · 골판지 우편함](daily/2026-12-26-war-cardboard-post/index.html) | 밝은 골판지 우편 분류함에서 두 장의 카드를 겨뤄 큰 숫자가 우편물을 가져가는 고전 전쟁 카드입니다. |
 | 2026-12-25 | [단어 찾기 · 리소 벽화](daily/2026-12-25-word-search-riso-wall/index.html) | 형광 리소 포스터의 8×8 낱말 벽에서 첫 글자와 끝 글자를 이어 네 개의 숨은 낱말을 찾는 고전 단어 찾기입니다. |
 | 2026-12-24 | [브레이크스루 · 신호 타일](daily/2026-12-24-breakthrough-signal-tile/index.html) | 청사진 신호판의 기울어진 6×6 격자에서 빨강·파랑 신호를 전진시켜 상대편 끝 줄에 먼저 도달하거나 마지막 상대 신호를 잡는 고전 브레이크스루입니다. |
 | 2026-12-23 | [단어 사다리 · 활자 계단](daily/2026-12-23-word-ladder-type-stairs/index.html) | 미색 종이 위 세로 활자 무대에서 한 글자씩 바꿔 목표 단어에 닿는 고전 단어 사다리입니다. |
@@ -16,9 +17,14 @@
 | 2026-12-19 | [L 게임 · 도자기 작업대](daily/2026-12-19-l-game-ceramic-studio/index.html) | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
 | 2026-12-18 | [텐핀 볼링 · 스코어 레인](daily/2026-12-18-ten-pin-bowling/index.html) | 크림 비닐 레인에서 공을 굴려 열 프레임의 핀을 쓰러뜨리는 고전 텐핀 볼링입니다. |
 | 2026-12-17 | [팩맨 · 유리벽 미로](daily/2026-12-17-pacman-glass-maze/index.html) | 맑은 청록 유리 블록 미로에서 방향키와 조작판으로 빛 점을 모두 모으는 고전 팩맨입니다. |
-| 2026-12-16 | [클로버 · 포스터 인쇄소](daily/2026-12-16-clobber-poster-press/index.html) | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
 
 ## 최근 게임 화면
+### 전쟁 카드 · 골판지 우편함
+
+![밝은 하늘빛 배경의 골판지 우편 분류함에서 붉은 우편 카드 두 장을 겨루는 전쟁 카드 게임판](daily/2026-12-26-war-cardboard-post/screenshot.png)
+
+[게임 파일](daily/2026-12-26-war-cardboard-post/index.html) · [모바일 화면](daily/2026-12-26-war-cardboard-post/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-26-war-cardboard-post/DESIGN.md)
+
 ### 단어 찾기 · 리소 벽화
 
 ![밝은 회벽의 형광 리소 포스터 위 8×8 큰 한글 격자에서 숨은 낱말을 찾는 단어 찾기 게임판](daily/2026-12-25-word-search-riso-wall/screenshot.png)
@@ -73,13 +79,8 @@
 
 [게임 파일](daily/2026-12-17-pacman-glass-maze/index.html) · [모바일 화면](daily/2026-12-17-pacman-glass-maze/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-17-pacman-glass-maze/DESIGN.md)
 
-### 클로버 · 포스터 인쇄소
-
-![크림 벽의 형광 실크스크린 포스터 위에서 붉은색과 코발트색 잉크 말을 덮는 클로버 게임판](daily/2026-12-16-clobber-poster-press/screenshot.png)
-
-[게임 파일](daily/2026-12-16-clobber-poster-press/index.html) · [모바일 화면](daily/2026-12-16-clobber-poster-press/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-16-clobber-poster-press/DESIGN.md)
-
 ## 테스트
+node daily/2026-12-26-war-cardboard-post/game-logic.test.js
 node daily/2026-12-25-word-search-riso-wall/game-logic.test.js
 node daily/2026-12-24-breakthrough-signal-tile/game-logic.test.js
 node daily/2026-12-23-word-ladder-type-stairs/game-logic.test.js
