@@ -1,0 +1,6 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>미니 체커 · 분필 운동장</title><link rel="stylesheet" href="styles.css"></head><body>
+<main><header><p class="kicker">여섯 칸 운동장</p><h1>미니 체커</h1><p class="how">내 말을 누른 뒤, 빛나는 대각선 칸을 누르세요. 잡을 수 있으면 꼭 잡아야 합니다.</p></header>
+<section class="score" aria-label="점수"><div class="team red"><b>빨강</b><span id="red-count">6</span></div><p id="message" role="status" aria-live="polite"></p><div class="team blue"><b>파랑</b><span id="blue-count">6</span></div></section>
+<section id="board" class="board" aria-label="체커 게임판"></section>
+<div class="actions"><button id="reset" type="button">새 운동장</button><p id="turn">빨강 차례</p></div>
+</main><script src="game-logic.js"></script><script src="app.js"></script></body></html>

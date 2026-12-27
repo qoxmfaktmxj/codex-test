@@ -1461,3 +1461,11 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
 | 2026-12-16 | 클로버 · 포스터 인쇄소 | 형광 실크스크린 포스터 위에서 이웃한 상대 잉크를 덮어 더 이상 움직일 수 없게 만드는 고전 클로버입니다. |
+
+| 2026-12-17 | [팩맨 · 유리벽 미로](daily/2026-12-17-pacman-glass-maze/index.html) | 맑은 청록 유리 블록 미로에서 방향키와 조작판으로 빛 점을 모두 모으는 고전 팩맨입니다. |
+
+### 팩맨 · 유리벽 미로
+
+![밝은 하늘색 유리 블록 미로에서 노란 팩맨이 빛 점을 모으고 산호색 유령을 피하는 게임판](daily/2026-12-17-pacman-glass-maze/screenshot.png)
+
+[게임 파일](daily/2026-12-17-pacman-glass-maze/index.html) · [모바일 화면](daily/2026-12-17-pacman-glass-maze/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-17-pacman-glass-maze/DESIGN.md)

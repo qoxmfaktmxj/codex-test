@@ -1,0 +1,13 @@
+(function(root,factory){const api=factory();if(typeof module!=='undefined')module.exports=api;root.ChalkCheckersLogic=api;})(globalThis,function(){
+ const SIZE=6,base=p=>p?.replace('King',''),other=t=>t==='red'?'blue':'red',isKing=p=>p?.endsWith('King');
+ const createBoard=()=>Array.from({length:SIZE},(_,r)=>Array.from({length:SIZE},(_,c)=>(r+c)%2?(r<2?'blue':r>3?'red':null):null));
+ const createGame=()=>({board:createBoard(),turn:'red',over:false,winner:null,message:'빨강 차례예요. 말을 눌러 대각선 앞으로 옮기세요.',chain:null});
+ const inBoard=(r,c)=>r>=0&&r<SIZE&&c>=0&&c<SIZE;
+ const rawMoves=(game,row,col)=>{const piece=game.board[row]?.[col];if(base(piece)!==game.turn)return [];const dirs=isKing(piece)?[-1,1]:[base(piece)==='red'?-1:1],moves=[];for(const dir of dirs)for(const dc of [-1,1]){const nr=row+dir,nc=col+dc;if(inBoard(nr,nc)&&!game.board[nr][nc])moves.push({row:nr,col:nc});const jr=row+dir*2,jc=col+dc*2;if(inBoard(jr,jc)&&base(game.board[nr]?.[nc])===other(base(piece))&&!game.board[jr][jc])moves.push({row:jr,col:jc,capture:{row:nr,col:nc}});}return moves;};
+ const allCaptures=(game,turn)=>game.board.flatMap((line,r)=>line.flatMap((piece,c)=>base(piece)===turn?rawMoves({...game,turn},r,c).filter(m=>m.capture):[]));
+ const legalMoves=(game,row,col)=>{if(game.over||(game.chain&&(game.chain.row!==row||game.chain.col!==col)))return [];const moves=rawMoves(game,row,col),captures=allCaptures(game,game.turn);return captures.length?moves.filter(m=>m.capture):moves;};
+ const count=(board,color)=>board.flat().filter(p=>base(p)===color).length;
+ const hasMove=(game,turn)=>game.board.some((line,r)=>line.some((p,c)=>base(p)===turn&&legalMoves({...game,turn,chain:null},r,c).length));
+ const movePiece=(game,row,col,toRow,toCol)=>{if(game.over)return game;const move=legalMoves(game,row,col).find(m=>m.row===toRow&&m.col===toCol);if(!move)return game;const board=game.board.map(line=>[...line]);let piece=board[row][col];board[row][col]=null;if((base(piece)==='red'&&toRow===0)||(base(piece)==='blue'&&toRow===SIZE-1))piece=`${base(piece)}King`;board[toRow][toCol]=piece;if(move.capture)board[move.capture.row][move.capture.col]=null;const own=base(piece),nextTurn=other(own),next={...game,board,turn:nextTurn,chain:null};if(!count(board,nextTurn)||!hasMove(next,nextTurn))return {...next,over:true,winner:own,message:`${own==='red'?'빨강':'파랑'} 팀 승리! 다시 운동장을 열어 볼까요?`};const follow=move.capture?rawMoves({...next,turn:own},toRow,toCol).filter(m=>m.capture):[];if(follow.length)return {...next,turn:own,chain:{row:toRow,col:toCol},message:'연속 잡기예요! 같은 말을 다시 움직이세요.'};return {...next,message:move.capture?'잡았어요! 상대 차례입니다.':'좋아요. 상대 차례입니다.'};};
+ return {createGame,legalMoves,movePiece};
+});

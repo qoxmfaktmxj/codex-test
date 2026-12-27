@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {createGame,legalMoves,movePiece}=require('./game-logic');
+let game=createGame();
+assert.equal(game.board.length,6);assert.equal(game.turn,'red');assert.equal(game.over,false);
+assert.deepEqual(legalMoves(game,4,1),[{row:3,col:0},{row:3,col:2}]);
+game=movePiece(game,4,1,3,2);assert.equal(game.board[3][2],'red');assert.equal(game.board[4][1],null);assert.equal(game.turn,'blue');
+const capture={board:[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,'blue',null,null,null,null],[null,null,'red',null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],turn:'red',over:false,winner:null,message:''};
+assert.deepEqual(legalMoves(capture,3,2),[{row:1,col:0,capture:{row:2,col:1}}]);
+let won=movePiece(capture,3,2,1,0);assert.equal(won.board[2][1],null);assert.equal(won.over,true);assert.equal(won.winner,'red');
+assert.deepEqual(movePiece(won,1,0,0,1),won);
+console.log('미니 체커 분필 운동장 로직 테스트 통과');
+const chain={board:Array.from({length:6},()=>Array(6).fill(null)),turn:'red',over:false,winner:null,message:'',chain:null};
+chain.board[5][0]='red';chain.board[4][1]='blue';chain.board[2][3]='blue';
+let chained=movePiece(chain,5,0,3,2);assert.equal(chained.turn,'red');assert.deepEqual(legalMoves(chained,3,2),[{row:1,col:4,capture:{row:2,col:3}}]);
+const crown={board:Array.from({length:6},()=>Array(6).fill(null)),turn:'red',over:false,winner:null,message:'',chain:null};crown.board[1][0]='red';crown.board[3][4]='blue';
+let kinged=movePiece(crown,1,0,0,1);assert.equal(kinged.board[0][1],'redKing');assert.deepEqual(legalMoves({...kinged,turn:'red'},0,1),[{row:1,col:0},{row:1,col:2}]);
