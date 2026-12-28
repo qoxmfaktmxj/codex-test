@@ -1469,3 +1469,11 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![밝은 하늘색 유리 블록 미로에서 노란 팩맨이 빛 점을 모으고 산호색 유령을 피하는 게임판](daily/2026-12-17-pacman-glass-maze/screenshot.png)
 
 [게임 파일](daily/2026-12-17-pacman-glass-maze/index.html) · [모바일 화면](daily/2026-12-17-pacman-glass-maze/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-17-pacman-glass-maze/DESIGN.md)
+
+
+## 2026-12-18 텐핀 볼링 · 스코어 레인
+### 텐핀 볼링 · 스코어 레인
+
+![크림 비닐 볼링 레인에서 청록 공으로 빨강 핀을 쓰러뜨리는 텐핀 볼링 게임판](daily/2026-12-18-ten-pin-bowling/screenshot.png)
+
+[게임 파일](daily/2026-12-18-ten-pin-bowling/index.html) · [모바일 화면](daily/2026-12-18-ten-pin-bowling/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-18-ten-pin-bowling/DESIGN.md)

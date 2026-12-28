@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const {createGame,legalMoves,movePiece}=require('./game-logic');
+let game=createGame();
+assert.equal(game.turn,'tiger'); assert.equal(game.board.length,5);
+assert.deepEqual(legalMoves(game,0,0).map(m=>[m.row,m.col]).sort(),[[0,1],[1,0],[1,1]]);
+game=movePiece(game,0,0,1,1); assert.equal(game.board[1][1],'tiger'); assert.equal(game.turn,'goat');
+const hunt={board:Array.from({length:5},()=>Array(5).fill(null)),turn:'tiger',over:false,winner:null,message:''};
+hunt.board[2][0]='tiger';hunt.board[2][1]='goat';
+assert.deepEqual(legalMoves(hunt,2,0).find(m=>m.capture),{row:2,col:2,capture:{row:2,col:1}});
+let caught=movePiece(hunt,2,0,2,2);assert.equal(caught.board[2][1],null);assert.equal(caught.captured,1);
+const trapped={board:Array.from({length:5},()=>Array(5).fill('goat')),turn:'tiger',over:false,winner:null,message:'',captured:0};trapped.board[2][2]='tiger';
+let ended=movePiece(trapped,2,2,2,2);assert.equal(ended.over,true);assert.equal(ended.winner,'goat');
+console.log('바그찰 직조 들판 로직 테스트 통과');
