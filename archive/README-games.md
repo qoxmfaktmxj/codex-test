@@ -1477,3 +1477,13 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 ![크림 비닐 볼링 레인에서 청록 공으로 빨강 핀을 쓰러뜨리는 텐핀 볼링 게임판](daily/2026-12-18-ten-pin-bowling/screenshot.png)
 
 [게임 파일](daily/2026-12-18-ten-pin-bowling/index.html) · [모바일 화면](daily/2026-12-18-ten-pin-bowling/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-18-ten-pin-bowling/DESIGN.md)
+
+### L 게임 · 도자기 작업대
+
+![옅은 청회색 도자기 작업대의 커다란 4×4 유약 타일에서 코발트와 테라코타 L 조각을 옮기는 L 게임판](../daily/2026-12-19-l-game-ceramic-studio/screenshot.png)
+
+[게임 파일](../daily/2026-12-19-l-game-ceramic-studio/index.html) · [모바일 화면](../daily/2026-12-19-l-game-ceramic-studio/screenshot-mobile.png) · [디자인 비교와 검증](../daily/2026-12-19-l-game-ceramic-studio/DESIGN.md)
+
+| 날짜 | 게임 | 설명 |
+| --- | --- | --- |
+| 2026-12-19 | L 게임 · 도자기 작업대 | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |

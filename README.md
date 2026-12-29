@@ -7,6 +7,7 @@
 
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
+| 2026-12-29 | [핀 솔리테어 · 린넨 도장판](daily/2026-12-29-peg-solitaire-linen/index.html) | 밝은 린넨 종이 위 청록 도장판에서 핀을 뛰어넘어 하나만 남기는 고전 핀 솔리테어입니다. |
 | 2026-12-28 | [바그찰 · 직조 들판](daily/2026-12-28-bagh-chal-weave/index.html) | 밝은 라일락 직조 들판의 5×5 매듭에서 호랑이가 염소 다섯을 잡고, 염소가 호랑이의 길을 막는 네팔 고전 바그찰입니다. |
 | 2026-12-27 | [미니 체커 · 분필 운동장](daily/2026-12-27-checkers-chalkyard/index.html) | 연한 콘크리트 운동장의 거친 분필 6×6 판에서 빨강·파랑 말을 대각선으로 옮겨 상대 말을 잡는 고전 미니 체커입니다. |
 | 2026-12-26 | [전쟁 카드 · 골판지 우편함](daily/2026-12-26-war-cardboard-post/index.html) | 밝은 골판지 우편 분류함에서 두 장의 카드를 겨뤄 큰 숫자가 우편물을 가져가는 고전 전쟁 카드입니다. |
@@ -19,6 +20,12 @@
 | 2026-12-19 | [L 게임 · 도자기 작업대](daily/2026-12-19-l-game-ceramic-studio/index.html) | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
 
 ## 최근 게임 화면
+### 핀 솔리테어 · 린넨 도장판
+
+![밝은 린넨 종이 위 청록 도장판에서 붉은 핀을 뛰어넘는 핀 솔리테어 게임판](daily/2026-12-29-peg-solitaire-linen/screenshot.png)
+
+[게임 파일](daily/2026-12-29-peg-solitaire-linen/index.html) · [모바일 화면](daily/2026-12-29-peg-solitaire-linen/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-29-peg-solitaire-linen/DESIGN.md)
+
 ### 바그찰 · 직조 들판
 
 ![밝은 라일락 직조 들판의 대각 매듭판에서 호랑이와 염소가 맞서는 바그찰 게임판](daily/2026-12-28-bagh-chal-weave/screenshot.png)
@@ -73,14 +80,9 @@
 
 [게임 파일](daily/2026-12-20-pong-hau-ki-thread-spool/index.html) · [모바일 화면](daily/2026-12-20-pong-hau-ki-thread-spool/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-20-pong-hau-ki-thread-spool/DESIGN.md)
 
-### L 게임 · 도자기 작업대
-
-![옅은 청회색 도자기 작업대의 커다란 4×4 유약 타일에서 코발트와 테라코타 L 조각을 옮기는 L 게임판](daily/2026-12-19-l-game-ceramic-studio/screenshot.png)
-
-[게임 파일](daily/2026-12-19-l-game-ceramic-studio/index.html) · [모바일 화면](daily/2026-12-19-l-game-ceramic-studio/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-19-l-game-ceramic-studio/DESIGN.md)
-
 
 ## 테스트
+node daily/2026-12-29-peg-solitaire-linen/game-logic.test.js
 node daily/2026-12-28-bagh-chal-weave/game-logic.test.js
 node daily/2026-12-27-checkers-chalkyard/game-logic.test.js
 node daily/2026-12-26-war-cardboard-post/game-logic.test.js
