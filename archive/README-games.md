@@ -1487,3 +1487,9 @@ node daily/2026-07-12-royal-ur/game-logic.test.js
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
 | 2026-12-19 | L 게임 · 도자기 작업대 | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
+
+### 퐁하우키 · 실타래 방
+
+![캔버스 재봉 상자의 실길에서 실패를 옮기는 퐁하우키](../daily/2026-12-20-pong-hau-ki-thread-spool/screenshot.png)
+
+[게임 파일](../daily/2026-12-20-pong-hau-ki-thread-spool/index.html)
