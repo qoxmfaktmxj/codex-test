@@ -1,0 +1,13 @@
+const assert = require('assert');
+const { createBoard, placeStone, checkWinner, nextTurn } = require('./game-logic.js');
+let b = createBoard(9);
+assert.strictEqual(b.length, 81);
+b = placeStone(b, 40, '사람');
+assert.strictEqual(b[40], '사람');
+assert.throws(() => placeStone(b, 40, '컴퓨터'), /이미/);
+let line = createBoard(9);
+[0,1,2,3,4].forEach(i => { line = placeStone(line, i, '사람'); });
+assert.strictEqual(checkWinner(line, 4, 0, 9), '사람');
+assert.strictEqual(checkWinner(createBoard(9), 40, 4, 9), null);
+assert.strictEqual(nextTurn('사람'), '컴퓨터');
+console.log('미니 오목 로직 테스트 통과');

@@ -5,6 +5,7 @@
 
 ## 최근 게임 목록
 
+| 2026-12-31 | [미니 오목 · 조개 정원](daily/2026-12-31-mini-gomoku-shell-garden/index.html) | 산호빛 바닷가 정원에서 사람과 컴퓨터가 다섯 알을 먼저 잇는 9×9 미니 오목입니다. |
 | 2026-12-30 | [님 · 접힌 종이](daily/2026-12-30-nim-folded-paper/index.html) | 접힌 종이 위 세 더미의 잉크 막대를 번갈아 덜어 마지막 막대를 가져가는 고전 님 게임입니다. |
 | 날짜 | 게임 | 설명 |
 | --- | --- | --- |
@@ -16,10 +17,14 @@
 | 2026-12-24 | [브레이크스루 · 신호 타일](daily/2026-12-24-breakthrough-signal-tile/index.html) | 청사진 신호판의 기울어진 6×6 격자에서 빨강·파랑 신호를 전진시켜 상대편 끝 줄에 먼저 도달하거나 마지막 상대 신호를 잡는 고전 브레이크스루입니다. |
 | 2026-12-23 | [단어 사다리 · 활자 계단](daily/2026-12-23-word-ladder-type-stairs/index.html) | 미색 종이 위 세로 활자 무대에서 한 글자씩 바꿔 목표 단어에 닿는 고전 단어 사다리입니다. |
 | 2026-12-22 | [사밭 코노 · 바틱 안뜰](daily/2026-12-22-four-field-kono-batik-courtyard/index.html) | 민트 바틱 안뜰의 4×4 판에서 말을 대각선 앞으로 옮겨 맞은편 줄에 먼저 닿는 고전 사밭 코노입니다. |
-| 2026-12-21 | [크램 · 자석 타일 실험대](daily/2026-12-21-cram-magnet-lab/index.html) | 주황 고무 매트의 7×7 격자에 검은·흰 자석 도미노를 놓아 마지막 자리를 차지하는 고전 크램입니다. |
-| 2026-12-19 | [L 게임 · 도자기 작업대](daily/2026-12-19-l-game-ceramic-studio/index.html) | 유약 타일 작업대에서 L 조각과 두 구슬을 번갈아 옮겨 상대의 다음 배치를 막는 고전 L 게임입니다. |
 
 ## 최근 게임 화면
+### 미니 오목 · 조개 정원
+
+![산호빛 바닷가 정원 위 기울어진 민트색 9×9 오목판](daily/2026-12-31-mini-gomoku-shell-garden/screenshot.png)
+
+[게임 파일](daily/2026-12-31-mini-gomoku-shell-garden/index.html) · [모바일 화면](daily/2026-12-31-mini-gomoku-shell-garden/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-31-mini-gomoku-shell-garden/DESIGN.md)
+
 ### 님 · 접힌 종이
 
 ![접힌 종이 위 세 더미의 붉은 잉크 막대를 덜어내는 님 게임판](daily/2026-12-30-nim-folded-paper/screenshot.png)
@@ -74,14 +79,9 @@
 
 [게임 파일](daily/2026-12-22-four-field-kono-batik-courtyard/index.html) · [모바일 화면](daily/2026-12-22-four-field-kono-batik-courtyard/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-22-four-field-kono-batik-courtyard/DESIGN.md)
 
-### 크램 · 자석 타일 실험대
-
-![주황 고무 매트의 7×7 격자에서 검은 자석 타일을 놓는 크램 게임판](daily/2026-12-21-cram-magnet-lab/screenshot.png)
-
-[게임 파일](daily/2026-12-21-cram-magnet-lab/index.html) · [모바일 화면](daily/2026-12-21-cram-magnet-lab/screenshot-mobile.png) · [디자인 비교와 검증](daily/2026-12-21-cram-magnet-lab/DESIGN.md)
-
 
 ## 테스트
+node daily/2026-12-31-mini-gomoku-shell-garden/game-logic.test.js
 node daily/2026-12-30-nim-folded-paper/game-logic.test.js
 node daily/2026-12-29-peg-solitaire-linen/game-logic.test.js
 node daily/2026-12-28-bagh-chal-weave/game-logic.test.js
