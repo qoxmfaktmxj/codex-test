@@ -1,0 +1,12 @@
+const assert = require('assert');
+const { createState, addEdge, completedBoxes, nextPlayer, isFinished } = require('./game-logic.js');
+let s = createState(3);
+assert.strictEqual(s.edges.length, 0);
+assert.deepStrictEqual(addEdge(s, 'h-0-0').edges, ['h-0-0']);
+assert.throws(() => addEdge(addEdge(s, 'h-0-0'), 'h-0-0'), /이미/);
+let box = createState(2);
+['h-0-0','h-1-0','v-0-0','v-0-1'].forEach(e => { box = addEdge(box, e); });
+assert.deepStrictEqual(completedBoxes(box, 2), ['0-0']);
+assert.strictEqual(nextPlayer('사람'), '상대');
+assert.strictEqual(isFinished({edges: Array(24).fill('x'), scores:[0,0]}, 3), true);
+console.log('점 잇기 로직 테스트 통과');
