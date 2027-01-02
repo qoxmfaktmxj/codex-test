@@ -5,6 +5,8 @@
 
 ## 최근 게임 목록
 
+| 2027-01-02 | [리본 짝맞추기 · 색면 리본](daily/2027-01-02-ribbon-pairs/index.html) | 무광 색면 카드 여섯 장을 뒤집어 같은 무늬의 짝을 찾는 고전 기억 게임입니다. |
+
 | 2027-01-01 | [점 잇기 · 잉크 인쇄소](daily/2027-01-01-dots-ink-press/index.html) | 따뜻한 인쇄 작업지에서 선을 이어 상자를 닫고 도장을 모으는 고전 점 잇기입니다. |
 
 | 2026-12-31 | [미니 오목 · 조개 정원](daily/2026-12-31-mini-gomoku-shell-garden/index.html) | 산호빛 바닷가 정원에서 사람과 컴퓨터가 다섯 알을 먼저 잇는 9×9 미니 오목입니다. |
@@ -21,6 +23,13 @@
 | 2026-12-22 | [사밭 코노 · 바틱 안뜰](daily/2026-12-22-four-field-kono-batik-courtyard/index.html) | 민트 바틱 안뜰의 4×4 판에서 말을 대각선 앞으로 옮겨 맞은편 줄에 먼저 닿는 고전 사밭 코노입니다. |
 
 ## 최근 게임 화면
+### 리본 짝맞추기 · 색면 리본
+
+![무광 색면 카드 여섯 장이 놓인 리본 짝맞추기 게임판](daily/2027-01-02-ribbon-pairs/screenshot.png)
+
+[게임 파일](daily/2027-01-02-ribbon-pairs/index.html) · [모바일 화면](daily/2027-01-02-ribbon-pairs/screenshot-mobile.png) · [디자인 비교와 검증](daily/2027-01-02-ribbon-pairs/DESIGN.md)
+
+
 ### 점 잇기 · 잉크 인쇄소
 
 ![따뜻한 종이 인쇄 작업지 위 점 잇기 게임판](daily/2027-01-01-dots-ink-press/screenshot.png)
@@ -89,6 +98,7 @@
 
 
 ## 테스트
+node daily/2027-01-02-ribbon-pairs/game-logic.test.js
 node daily/2027-01-01-dots-ink-press/game-logic.test.js
 node daily/2026-12-31-mini-gomoku-shell-garden/game-logic.test.js
 node daily/2026-12-30-nim-folded-paper/game-logic.test.js
